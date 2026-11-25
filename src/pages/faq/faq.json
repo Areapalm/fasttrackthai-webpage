@@ -1,0 +1,110 @@
+[
+  {
+    "id": "about",
+    "title": "About Company",
+    "items": [
+      {
+        "q": "What is Fast Track Service?",
+        "a": "Fast Track Service provides airport Fast Track, Thailand visa assistance, driving licenses and 30-day stamp extensions. Since 2021 we have helped clients at Bangkok, Phuket and Krabi airports, with a dedicated assistant and support in English and Russian."
+      },
+      {
+        "q": "Which services do you offer?",
+        "a": "Airport Fast Track at BKK, DMK, HKT and KBV; assistance with Thailand visas including the DTV; Thai driving licenses; and visa extensions. See all of our [services](/services)."
+      },
+      {
+        "q": "How can I contact you?",
+        "a": "You can reach us via WhatsApp at +66 955784906, email us at airportfasttrack.visathai@gmail.com, or use the Contact Us button on our website to see all the ways to reach us. We respond quickly, usually within minutes!"
+      },
+      {
+        "q": "What languages do you speak?",
+        "a": "Our team is fluent in English and Russian. We can assist you in both languages for all services."
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "We accept cash (THB, USD, EUR, RUB), bank transfers, credit cards, and cryptocurrency (USDT and others). Payment details are provided upon booking confirmation."
+      },
+      {
+        "q": "Can I cancel or modify my booking?",
+        "a": "Terms depend on the service. For Fast Track, cancellation is free 96 hours or more before the service. Full rules: [Cancellation & Refund Policy](/cancellation-policy)."
+      }
+    ]
+  },
+  {
+    "id": "fast_track",
+    "title": "Airport Fast Track",
+    "items": [
+      {
+        "q": "What is Fast Track at the airport?",
+        "a": "Fast Track is a VIP service that helps you skip the regular immigration queue. A personal assistant meets you at the gate on arrival or at the terminal on departure, guides you through the priority lane, and helps with baggage and exit."
+      },
+      {
+        "q": "Which airports do you cover?",
+        "a": "We provide Fast Track at Bangkok Suvarnabhumi ([BKK](/services/fast-track-bangkok)), Bangkok Don Mueang ([DMK](/services/fast-track-don-mueang)), Phuket ([HKT](/services/fast-track-phuket)) and Krabi ([KBV](/services/fast-track-krabi))."
+      },
+      {
+        "q": "How much does Fast Track cost?",
+        "a": "Arrival Fast Track and Departure Fast Track are each 3,900 THB. Buggy service and luggage handling start from 1,000 THB."
+      },
+      {
+        "q": "What is included in Arrival and Departure Fast Track?",
+        "a": "Arrival: a personal meet at the gate, express immigration, baggage help and exit assistance. Departure: a meeting at the terminal, check-in support, and priority security and immigration."
+      },
+      {
+        "q": "How does the Fast Track service work?",
+        "a": "After booking, you send us your flight details. Our assistant meets you at the arranged point, guides you through the priority lane and accompanies you through the airport."
+      },
+      {
+        "q": "Do I need to book Fast Track in advance?",
+        "a": "Yes, we recommend booking in advance so we can arrange your assistant. Contact us via WhatsApp with your name, flight number and date; we will do our best to help even on short notice."
+      },
+      {
+        "q": "Can I use Fast Track for my whole family?",
+        "a": "Yes. Fast Track suits families with children, elderly travelers, or anyone who wants to avoid long queues. Message us on WhatsApp with your group size for an exact quote."
+      },
+      {
+        "q": "What documents do I need for Fast Track?",
+        "a": "You need your valid passport and your flight details. Our assistant will help you with any required forms."
+      },
+      {
+        "q": "What is the cancellation policy for Fast Track?",
+        "a": "100% prepayment. Free cancellation 96 hours or more before the service. Later or no-show: non-refundable. If your flight is cancelled and we can move the service, we reschedule (no cash refund). If the trip does not happen and we cannot reschedule: 50% refund. Full terms: [Cancellation & Refund Policy](/cancellation-policy)."
+      }
+    ]
+  },
+  {
+    "id": "visa",
+    "title": "Visa & Documents",
+    "items": [
+      {
+        "q": "Which visas do you help with?",
+        "a": "We assist with the Destination Thailand Visa (DTV), Retirement (Non-O), Education (ED) and Multiple-Entry Tourist (METV) visas. See [Visa Services](/phuket-visa-service)."
+      },
+      {
+        "q": "How much does a visa extension cost?",
+        "a": "A stamp / tourist visa (TR) extension and a DTV extension are each 5,000 THB, government fee included. Annual Non-O Marriage or Retirement extensions start from 50,000 THB. Details: [Visa Extension](/services/visa-extension-phuket)."
+      },
+      {
+        "q": "What is a border run?",
+        "a": "A border run is a short trip outside Thailand to get a new entry stamp. It starts from 4,500 THB with transport, a guide and border assistance included, and is useful when you can no longer extend at immigration."
+      }
+    ]
+  },
+  {
+    "id": "license",
+    "title": "Driving License",
+    "items": [
+      {
+        "q": "How can I get a Thai driving license?",
+        "a": "We help you get a Thai driving license. You need your passport, a valid visa, a medical certificate (we help obtain it) and a residence certificate. We handle the paperwork and accompany you to the transport office. See [Driving License](/services/driving-license-phuket)."
+      },
+      {
+        "q": "How much does a Thai driving license cost?",
+        "a": "Car license: 18,000 THB. Motorcycle license: 18,000 THB. Car + motorcycle: 28,000 THB. License renewal starts from 7,500 THB."
+      },
+      {
+        "q": "How long is the license valid?",
+        "a": "Your first Thai license is valid for 2 years, and can then be renewed for a 5-year license."
+      }
+    ]
+  }
+]

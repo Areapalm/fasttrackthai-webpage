@@ -1,0 +1,99 @@
+{
+  "title": "Cancellation & Refund Policy - Fast Track Service",
+  "lead": "These are Fast Track Service’s standard terms. We confirm the exact terms in WhatsApp before you pay. If a partner or authority has stricter rules, we tell you before any charge.",
+  "meta": "Deadlines are Thailand local time (ICT, UTC+7). Cancellations must be sent in writing via WhatsApp.",
+  "nav": [
+    [
+      "#cp-general",
+      "General rules"
+    ],
+    [
+      "#cp-fast-track",
+      "Fast Track"
+    ],
+    [
+      "#cp-visa",
+      "Visa extensions"
+    ],
+    [
+      "#cp-license",
+      "Driving license"
+    ]
+  ],
+  "cta": "Questions about a specific booking — WhatsApp us with the date and the service.",
+  "sections": [
+    {
+      "id": "cp-general",
+      "h": "General rules",
+      "b": [
+        {
+          "t": "ul",
+          "x": [
+            "A booking is confirmed once the stated prepayment is received.",
+            "Where a refund is due, we return it by the same method you paid, usually within 5–14 business days.",
+            "No-shows and no-contact at the agreed meeting time are non-refundable.",
+            "To cancel or change a booking, message us on WhatsApp with the service date, the name on the booking, and what you need to change."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-fast-track",
+      "h": "Fast Track",
+      "b": [
+        {
+          "t": "p",
+          "cls": "cp-pay",
+          "x": "100% prepayment."
+        },
+        {
+          "t": "ul",
+          "x": [
+            "Free cancellation 96 hours or more before the service: full refund.",
+            "Less than 96 hours before the service: non-refundable.",
+            "No-show: non-refundable.",
+            "If your flight is delayed, we move Fast Track to the actual arrival/departure time at no extra charge.",
+            "If your flight is cancelled or retimed and we can move the service to a new date, we reschedule — no cash refund.",
+            "If the flight is cancelled, the trip does not happen, and we cannot reschedule: 50% refund."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-visa",
+      "h": "Visa extensions",
+      "b": [
+        {
+          "t": "p",
+          "cls": "cp-pay",
+          "x": "Payment terms are confirmed in WhatsApp before you pay."
+        },
+        {
+          "t": "ul",
+          "x": [
+            "For standard stamp / TR / DTV extensions we guarantee the result: if the extension is not approved due to anything on our side, we refund our service fee.",
+            "Reasons outside our control (for example an overstay or a blacklisted passport) are explained before payment.",
+            "For other visa services, the exact cancellation and refund terms are confirmed in WhatsApp before you pay."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp-license",
+      "h": "Driving license",
+      "b": [
+        {
+          "t": "p",
+          "cls": "cp-pay",
+          "x": "Payment terms are confirmed in WhatsApp before you pay."
+        },
+        {
+          "t": "ul",
+          "x": [
+            "The exact cancellation and refund terms for your license service (new license or renewal) are confirmed in WhatsApp before you pay."
+          ]
+        }
+      ]
+    }
+  ]
+}
