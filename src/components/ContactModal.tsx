@@ -31,7 +31,6 @@ export function ContactModal({ open, onClose, modal, socials, contact }: Props) 
   }
   const social = (icon: string) => socials.find((x) => x.icon === icon)
   const channels = [
-    { key: 'phone', icon: 'phone' as const, label: modal.phonePlaceholder, value: contact.phone, href: `tel:${contact.phone.replace(/[^\d+]/g, '')}`, external: false },
     { key: 'email', icon: 'mail' as const, label: 'Email', value: contact.email, href: `mailto:${contact.email}`, external: false },
     ...(['whatsapp', 'instagram', 'facebook'] as const).flatMap((k) => {
       const x = social(k)
