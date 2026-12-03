@@ -1,11 +1,11 @@
-import { createElement as ce, useState, type CSSProperties, type ReactNode } from 'react'
+import { createElement as ce, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 import {
   AlarmClock, Baby, BadgeCheck, Banknote, Bike, Briefcase, Building, Building2, Bus, Calendar, Car, ChefHat, CircleAlert, CircleCheck,
   CircleDollarSign, ClipboardList, Clock, Coins, CreditCard, Crown, File, Gem, Globe, GraduationCap, Hand, Handshake, HardHat, Heart,
   Hotel, House, KeyRound, Landmark, Lightbulb, Lock, Luggage, Martini, MessageCircle, Monitor, Moon, Package, PartyPopper, PawPrint,
   PenLine, Plane, PlaneLanding, PlaneTakeoff, Radio, RefreshCw, Sailboat, Scale, ScrollText, Search, ShieldCheck, Shirt, Smile,
-  Sofa, Sparkles, Star, Target, Timer, TreePalm, TrendingUp, Truck, Umbrella, User, Users, Utensils, Waves, Wrench, Zap, BookUser,
+  Sofa, Sparkles, Star, Target, Timer, TreePalm, TrendingUp, Truck, Umbrella, User, Users, Utensils, Waves, Wrench, Zap, BookUser, ChevronLeft, ChevronRight,
   type LucideIcon,
 } from 'lucide-react'
 import { AppLink } from '@/components/AppLink'
@@ -81,6 +81,37 @@ function FaqGroup({ node, env }: { node: Extract<TNode, { t: string }>; env: Env
     return renderNode(c, i, env)
   })
   return createElement(node.t, { className: node.a?.className as string }, kids)
+}
+
+
+/** Horizontally scrolling row of cards with left/right buttons; cards keep their 4-per-row width. */
+function Carousel({ className, children }: { className: string; children: ReactNode }) {
+  const track = useRef<HTMLDivElement>(null)
+  const [edge, setEdge] = useState({ start: true, end: false })
+  const update = () => {
+    const el = track.current
+    if (!el) return
+    setEdge({ start: el.scrollLeft <= 8, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 8 })
+  }
+  useEffect(() => {
+    update()
+    window.addEventListener('resize', update)
+    return () => window.removeEventListener('resize', update)
+  }, [])
+  const step = (dir: number) => {
+    const el = track.current
+    if (!el) return
+    const card = el.firstElementChild as HTMLElement | null
+    const w = (card?.offsetWidth ?? 280) + 20
+    el.scrollBy({ left: dir * w, behavior: 'smooth' })
+  }
+  return (
+    <div className="ve-carousel">
+      <button type="button" className="ve-carousel-btn ve-carousel-prev" aria-label="Previous" disabled={edge.start} onClick={() => step(-1)}><ChevronLeft strokeWidth={2.2} /></button>
+      <div ref={track} className={className} onScroll={update}>{children}</div>
+      <button type="button" className="ve-carousel-btn ve-carousel-next" aria-label="Next" disabled={edge.end} onClick={() => step(1)}><ChevronRight strokeWidth={2.2} /></button>
+    </div>
+  )
 }
 
 function Answer({ props, children, tag, open }: { props: Record<string, unknown>; children: ReactNode; tag: string; open: boolean }) {
@@ -168,6 +199,9 @@ function renderNode(n: TNode, key: number | string, env: Env): ReactNode {
   if (tag === 'option') {
     delete props.selected
     return createElement('option', props, (n.c ?? []).map((c, i) => renderNode(c, i, childEnv)))
+  }
+  if (hasTok(cls, /^ve-services-carousel$/)) {
+    return <Carousel key={key} className={cls as string}>{(n.c ?? []).map((c, i) => renderNode(c, i, { ...childEnv, stagger: false }))}</Carousel>
   }
   if (tag === 'form') {
     props.onSubmit = (e: React.FormEvent<HTMLFormElement>) => {

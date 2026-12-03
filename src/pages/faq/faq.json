@@ -9,7 +9,7 @@
       },
       {
         "q": "Which services do you offer?",
-        "a": "Airport Fast Track at BKK, DMK, HKT and KBV; assistance with Thailand visas including the DTV; Thai driving licenses; and visa extensions. See all of our [services](/services)."
+        "a": "Airport Fast Track at BKK, DMK, HKT, KBV and USM; assistance with Thailand visas including the DTV; Thai driving licenses; and visa extensions. See all of our [services](/services)."
       },
       {
         "q": "How can I contact you?",
@@ -39,11 +39,11 @@
       },
       {
         "q": "Which airports do you cover?",
-        "a": "We provide Fast Track at Bangkok Suvarnabhumi ([BKK](/services/fast-track-bangkok)), Bangkok Don Mueang ([DMK](/services/fast-track-don-mueang)), Phuket ([HKT](/services/fast-track-phuket)) and Krabi ([KBV](/services/fast-track-krabi))."
+        "a": "We provide Fast Track at Bangkok Suvarnabhumi ([BKK](/services/fast-track-bangkok)), Bangkok Don Mueang ([DMK](/services/fast-track-don-mueang)), Phuket ([HKT](/services/fast-track-phuket)), Krabi ([KBV](/services/fast-track-krabi)) and Samui ([USM](/services/fast-track-samui))."
       },
       {
         "q": "How much does Fast Track cost?",
-        "a": "Arrival Fast Track and Departure Fast Track are each 3,900 THB. Buggy service and luggage handling start from 1,000 THB."
+        "a": "Arrival Fast Track and Departure Fast Track each start from 3,900 THB. Buggy service and luggage handling start from 1,000 THB."
       },
       {
         "q": "What is included in Arrival and Departure Fast Track?",
@@ -95,11 +95,11 @@
     "items": [
       {
         "q": "How can I get a Thai driving license?",
-        "a": "We help you get a Thai driving license. You need your passport, a valid visa, a medical certificate (we help obtain it) and a residence certificate. We handle the paperwork and accompany you to the transport office. See [Driving License](/services/driving-license-phuket)."
+        "a": "We help you get a Thai driving license. You need your passport, a valid visa, a medical certificate (we help obtain it) and a residence certificate. We handle the paperwork and accompany you to the transport office. See [Driving License](/services/driving-license-bangkok)."
       },
       {
         "q": "How much does a Thai driving license cost?",
-        "a": "Car license: 18,000 THB. Motorcycle license: 18,000 THB. Car + motorcycle: 28,000 THB. License renewal starts from 7,500 THB."
+        "a": "Motorcycle license: 15,000 THB. Car license: 18,000 THB. Car + motorcycle combined: 28,000 THB. Motorcycle license renewal: 7,500 THB. Motorcycle renewal + new car license: 20,000 THB."
       },
       {
         "q": "How long is the license valid?",

@@ -26,7 +26,7 @@
               {
                 "t": "img",
                 "a": {
-                  "alt": "Visa Extension in Phuket — Stay Longer in Thailand (30 Days & More)"
+                  "alt": "Visa Extension in Thailand — Stay Longer in Thailand (30, 60, 90 Days)"
                 }
               }
             ]
@@ -55,7 +55,7 @@
                   {
                     "t": "h1",
                     "c": [
-                      "Visa Extension in Phuket — Stay Longer in Thailand (30 Days & More)"
+                      "Visa Extension in Thailand — Stay Longer in Thailand (30, 60, 90 Days)"
                     ]
                   },
                   {
@@ -161,7 +161,7 @@
               {
                 "t": "h2",
                 "c": [
-                  "What is a Visa Extension in Phuket?"
+                  "What is a Visa Extension in Thailand?"
                 ]
               },
               {
@@ -365,7 +365,7 @@
                           "className": "ve-service-subtitle"
                         },
                         "c": [
-                          "+30 days · Pattaya, Bangkok, Phuket"
+                          "+30, 60, 90 days · Pattaya, Bangkok, Phuket"
                         ]
                       },
                       {
@@ -441,7 +441,7 @@
                                   }
                                 ]
                               },
-                              " Adds another 30 days to your current stay"
+                              " Adds 30, 60 or 90 days to your current stay"
                             ]
                           },
                           {
@@ -1443,7 +1443,7 @@
                                   "className": "ve-compare-us ft-compare-vip"
                                 },
                                 "c": [
-                                  "+30 (stamp/TR) or +180 (DTV)"
+                                  "+30, 60, 90 (stamp/TR) or +180 (DTV)"
                                 ]
                               },
                               {
@@ -1598,19 +1598,19 @@
                   "className": "section-title"
                 },
                 "c": [
-                  "How We Extend Your Visa in Phuket — 5 Steps"
+                  "How We Extend Your Visa in Thailand — 5 Steps"
                 ]
               },
               {
                 "t": "div",
                 "a": {
-                  "className": "ve-timeline"
+                  "className": "ve-chevron-timeline"
                 },
                 "c": [
                   {
                     "t": "div",
                     "a": {
-                      "className": "ve-step"
+                      "className": "ve-chevron-step"
                     },
                     "c": [
                       {
@@ -1647,7 +1647,7 @@
                   {
                     "t": "div",
                     "a": {
-                      "className": "ve-step"
+                      "className": "ve-chevron-step"
                     },
                     "c": [
                       {
@@ -1684,7 +1684,7 @@
                   {
                     "t": "div",
                     "a": {
-                      "className": "ve-step"
+                      "className": "ve-chevron-step"
                     },
                     "c": [
                       {
@@ -1721,7 +1721,7 @@
                   {
                     "t": "div",
                     "a": {
-                      "className": "ve-step"
+                      "className": "ve-chevron-step"
                     },
                     "c": [
                       {
@@ -1758,7 +1758,7 @@
                   {
                     "t": "div",
                     "a": {
-                      "className": "ve-step"
+                      "className": "ve-chevron-step"
                     },
                     "c": [
                       {
@@ -2404,7 +2404,7 @@
                   "className": "section-title"
                 },
                 "c": [
-                  "Visa Extension Phuket — Frequently Asked Questions"
+                  "Visa Extension Thailand — Frequently Asked Questions"
                 ]
               },
               {
@@ -2599,7 +2599,7 @@
                           {
                             "t": "span",
                             "c": [
-                              "How do I extend a Thai visa by 30 days?"
+                              "How do I extend a Thai visa by 30, 60 or 90 days?"
                             ]
                           },
                           {
@@ -2634,7 +2634,7 @@
                           {
                             "t": "p",
                             "c": [
-                              "A tourist visa (TR) and visa-exempt entry can be extended by 30 days at any Thai immigration office — in Phuket it is at 482 Phuket Rd, Talat Yai. File the TM7 form, passport copies, a 4×6 cm photo, TM30 registration and pay the 1,900 THB government fee on any working day before your current stamp expires. With us — 5,000 ฿ all-inclusive, no queues, about 30 minutes on site."
+                              "A tourist visa (TR) and visa-exempt entry can be extended at any Thai immigration office — in Phuket it is at 482 Phuket Rd, Talat Yai. File the TM7 form, passport copies, a 4×6 cm photo, TM30 registration and pay the 1,900 THB government fee on any working day before your current stamp expires. With us — 5,000 ฿ all-inclusive, no queues, about 30 minutes on site."
                             ]
                           }
                         ]
@@ -2656,7 +2656,7 @@
                           {
                             "t": "span",
                             "c": [
-                              "How do I extend my stay in Thailand by 30 days in Phuket?"
+                              "How do I extend my stay in Thailand by 30, 60 or 90 days in Phuket?"
                             ]
                           },
                           {

@@ -1,5 +1,5 @@
 export interface Airport {
-  code: 'BKK' | 'DMK' | 'HKT' | 'KBV'
+  code: 'BKK' | 'DMK' | 'HKT' | 'KBV' | 'USM'
   path: string
   /** short city label used in nav / switcher */
   city: string
@@ -25,6 +25,10 @@ export const AIRPORTS: Airport[] = [
   {
     code: 'KBV', path: '/services/fast-track-krabi', city: 'Krabi', name: 'Krabi International Airport',
     about: 'Krabi International Airport serves Krabi and nearby destinations such as Ao Nang, Railay and the islands of the Andaman Sea.',
+  },
+  {
+    code: 'USM', path: '/services/fast-track-samui', city: 'Samui', name: 'Samui International Airport',
+    about: 'Samui International Airport serves Koh Samui and nearby islands such as Koh Phangan and Koh Tao in the Gulf of Thailand.',
   },
 ]
 

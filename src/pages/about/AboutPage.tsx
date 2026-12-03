@@ -20,13 +20,14 @@ const SERVICES: [string, string][] = [
   ['Fast Track Don Mueang (DMK)', '/services/fast-track-don-mueang'],
   ['Fast Track Phuket (HKT)', '/services/fast-track-phuket'],
   ['Fast Track Krabi (KBV)', '/services/fast-track-krabi'],
+  ['Fast Track Samui (USM)', '/services/fast-track-samui'],
   ['Visa Thailand', '/phuket-visa-service'],
-  ['Driving License Thailand', '/services/driving-license-phuket'],
-  ['Extension 30 Days', '/services/visa-extension-phuket'],
+  ['Driving License Thailand', '/services/driving-license-bangkok'],
+  ['Extension 30, 60, 90 Days', '/services/visa-extension-phuket'],
 ]
 
 const WHY: { icon: IconName; h: string; p: string }[] = [
-  { icon: 'crown', h: 'Premium Service', p: 'VIP airport Fast Track and personal assistance.' },
+  { icon: 'crown', h: 'Professional Service', p: 'VIP airport Fast Track and personal assistance.' },
   { icon: 'headset', h: 'Personal Assistance', p: 'A dedicated assistant, 7 days a week.' },
   { icon: 'star', h: '5-Star Google Reviews', p: 'Recognized by our clients for attentive service.' },
   { icon: 'shieldCheck', h: 'Trusted Since 2021', p: 'Reliable support and memorable experiences.' },

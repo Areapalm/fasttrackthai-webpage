@@ -20,12 +20,13 @@ const PHOTO_KEY: Record<string, string> = {
   'education-visa-thailand': 'education',
   'multiple-entry-tourist-visa-metv': 'metv',
   'visa-run-border-run': 'visa-run',
-  'driving-license-phuket': 'driving-license',
+  'driving-license-bangkok': 'driving-license',
   'visa-extension-phuket': 'extension',
   'fast-track-bangkok': 'fast-track-bangkok',
   'fast-track-don-mueang': 'fast-track-don-mueang',
   'fast-track-phuket': 'fast-track-phuket',
   'fast-track-krabi': 'fast-track-krabi',
+  'fast-track-samui': 'fast-track-samui',
 }
 const photoFor = (href: string) => {
   const key = PHOTO_KEY[href.split('/').pop() ?? '']
@@ -129,7 +130,7 @@ function HubPage({ path }: { path: string }) {
       {visa && (
         <section className="bg-gradient-to-br from-navy to-[var(--color-navy-mid)] py-16 text-center text-white">
           <Reveal className="mx-auto max-w-[600px] px-4">
-            <h2 className="mb-2 font-heading text-[1.5rem] font-bold md:text-[2rem]">{tx('Need Visa Help in Phuket?')}</h2>
+            <h2 className="mb-2 font-heading text-[1.5rem] font-bold md:text-[2rem]">{tx('Need Visa Help in Thailand?')}</h2>
             <p className="mb-6 text-white/90">{tx("Contact us for a free consultation — we'll find the best visa solution for you")}</p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="https://wa.me/66955784906" target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-lg bg-[#25D366] px-6 py-3.5 font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1da851]"><Icon name="whatsapp" className="h-5 w-5" />{tx('Ask via WhatsApp')}</a>

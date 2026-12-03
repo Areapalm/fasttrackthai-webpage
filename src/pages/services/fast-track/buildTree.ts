@@ -3,7 +3,7 @@ import { AIRPORTS, type Airport } from './airports'
 
 const WA = 'https://wa.me/66955784906'
 const wa = (text: string) => `${WA}?text=${encodeURIComponent(text)}`
-const PRICE = '3,900 ฿'
+const PRICE = 'Start from 3,900 ฿'
 
 const waIcon = (size: string): TNode => ({
   t: 'svg', a: { width: size, height: size, viewBox: '0 0 24 24', fill: 'currentColor' },
@@ -62,7 +62,7 @@ export function benefitsSection(a: Airport): TNode {
   const benefit = (icon: string, h: string, p: string): TNode =>
     el('div', 'ft-benefit-card', [el('div', 'benefit-icon', [{ e: icon }]), text('h4', h), text('p', p)])
   return el('section', 'ft-benefits', [container([
-    text('h2', `Why choose Fast Track at ${a.name}?`, 'section-title'),
+    text('h2', a.code === 'HKT' ? 'Why choose Fast Track in Thailand?' : `Why choose Fast Track at ${a.name}?`, 'section-title'),
     el('div', 'ft-benefits-grid', [
       benefit('user', 'Personal Meet & Greet', 'An English and Russian speaking assistant meets you at the gate on arrival or at the terminal on departure.'),
       benefit('timer', 'Express Immigration', 'Priority lane assistance to skip the regular immigration queue.'),
@@ -74,7 +74,7 @@ export function benefitsSection(a: Airport): TNode {
   ])])
 }
 
-/** Fast Track page for one airport (used for BKK, DMK and KBV). */
+/** Fast Track page for one airport (used for BKK, DMK, KBV and USM). */
 export function buildAirportTree(a: Airport): TNode[] {
   const short = `${a.name} (${a.code})`
   const hello = (service: string) => `Hi! I need ${service} at ${a.name} (${a.code})`
@@ -120,11 +120,11 @@ export function buildAirportTree(a: Airport): TNode[] {
       text('h2', 'Frequently Asked Questions', 'section-title'),
       el('div', 'faq-list', [
         faqItem(`What is Fast Track at ${a.name}?`, `Fast Track is a VIP service where a personal assistant meets you at ${short} and guides you through the priority lane at immigration, with support for arrival or departure.`),
-        faqItem(`How much does Fast Track cost at ${a.name}?`, `Arrival Fast Track and Departure Fast Track are each 3,900 THB. Contact us on WhatsApp with your flight details to confirm your booking.`),
+        faqItem(`How much does Fast Track cost at ${a.name}?`, `Arrival Fast Track and Departure Fast Track each start from 3,900 THB. Contact us on WhatsApp with your flight details to confirm your booking.`),
         faqItem(`What is included in Arrival Fast Track?`, 'A personal meet at the gate, express immigration, baggage help and exit assistance.'),
         faqItem(`What is included in Departure Fast Track?`, 'A meeting at the terminal, check-in support, and priority security and immigration.'),
         faqItem(`How do I book Fast Track at ${a.code}?`, 'Send us a WhatsApp message with your name, flight number, date and whether you need arrival or departure service. We recommend booking in advance so we can arrange your assistant.'),
-        faqItem('Do you offer Fast Track at other airports?', `Yes. We also provide Fast Track at Bangkok Suvarnabhumi (BKK), Bangkok Don Mueang (DMK), Phuket (HKT) and Krabi (KBV).`),
+        faqItem('Do you offer Fast Track at other airports?', `Yes. We also provide Fast Track at Bangkok Suvarnabhumi (BKK), Bangkok Don Mueang (DMK), Phuket (HKT), Krabi (KBV) and Samui (USM).`),
       ]),
     ])]),
 

@@ -27,8 +27,9 @@ const GROUPS: Group[] = [
       { label: 'Fast Track Don Mueang (DMK)', path: '/services/fast-track-don-mueang' },
       { label: 'Fast Track Phuket (HKT)', path: '/services/fast-track-phuket' },
       { label: 'Fast Track Krabi (KBV)', path: '/services/fast-track-krabi' },
-      { label: 'Extension 30 Days', path: '/services/visa-extension-phuket' },
-      { label: 'Driving License Thailand', path: '/services/driving-license-phuket' },
+      { label: 'Fast Track Samui (USM)', path: '/services/fast-track-samui' },
+      { label: 'Extension 30, 60, 90 Days', path: '/services/visa-extension-phuket' },
+      { label: 'Driving License Thailand', path: '/services/driving-license-bangkok' },
     ],
   },
   {

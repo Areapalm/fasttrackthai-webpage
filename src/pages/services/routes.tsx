@@ -2,7 +2,7 @@ import type { PageRoute } from '../types'
 import type { TNode } from './components/HtmlTree'
 import fastTrackPhuket from './data/fast-track-phuket.json'
 import { ServicePage } from './ServicePage'
-import drivingLicensePhuket from './data/driving-license-phuket.json'
+import drivingLicenseBangkok from './data/driving-license-bangkok.json'
 import visaExtensionPhuket from './data/visa-extension-phuket.json'
 import { AIRPORTS } from './fast-track/airports'
 import { airportSwitcher, benefitsSection, buildAirportTree, pricingSection } from './fast-track/buildTree'
@@ -31,11 +31,12 @@ const TITLES: Record<string, string> = {
   BKK: 'Fast Track Bangkok Airport (BKK) — VIP Immigration & Priority Lane - Fast Track Service',
   DMK: 'Fast Track Don Mueang Airport (DMK) — VIP Immigration & Priority Lane - Fast Track Service',
   KBV: 'Fast Track Krabi Airport (KBV) — VIP Immigration & Priority Lane - Fast Track Service',
+  USM: 'Fast Track Samui Airport (USM) — VIP Immigration & Priority Lane - Fast Track Service',
 }
 
 export const serviceRoutes: PageRoute[] = [
-  { path: '/services/driving-license-phuket', Component: () => <ServicePage tree={drivingLicensePhuket as TNode[]} title="Thai Driving License in Phuket — Get Your License - Fast Track Service" accent="var(--color-accent)" heroKey="driving-license" /> },
-  { path: '/services/visa-extension-phuket', Component: () => <ServicePage tree={visaExtensionPhuket as TNode[]} title="Visa Extension in Phuket \u2014 Stay Longer in Thailand (30 Days & More) - Fast Track Service" heroKey="visa-extension" /> },
+  { path: '/services/driving-license-bangkok', Component: () => <ServicePage tree={drivingLicenseBangkok as TNode[]} title="Thai Driving License in Bangkok — Get Your License - Fast Track Service" accent="var(--color-accent)" heroKey="driving-license" /> },
+  { path: '/services/visa-extension-phuket', Component: () => <ServicePage tree={visaExtensionPhuket as TNode[]} title="Visa Extension in Thailand \u2014 Stay Longer in Thailand (30, 60, 90 Days) - Fast Track Service" heroKey="visa-extension" /> },
   { path: '/services/fast-track-phuket', Component: () => <ServicePage tree={phuketTree()} title="Fast Track Phuket Airport (HKT) — VIP Immigration & Priority Lane - Fast Track Service" heroKey="fast-track-phuket" /> },
   ...AIRPORTS.filter((a) => a.code !== 'HKT').map((a): PageRoute => ({
     path: a.path,

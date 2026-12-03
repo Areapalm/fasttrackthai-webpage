@@ -343,7 +343,7 @@
     top: -12px;
     left: 50%;
     transform: translateX(-50%);
-    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+    background: linear-gradient(135deg, var(--color-brand-red) 0%, var(--color-brand-red-dark) 100%);
     color: #fff;
     padding: 6px 20px;
     border-radius: 20px;
@@ -354,14 +354,14 @@
 .svc-root .step-number {
     width: 80px;
     height: 80px;
-    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%);
+    background: linear-gradient(135deg, var(--color-brand-red) 0%, var(--color-brand-red-dark) 100%);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 2rem;
     font-weight: 700;
-    color: var(--color-navy);
+    color: #fff;
     margin: 0 auto 25px;
     position: relative;
     z-index: 1;
@@ -1224,21 +1224,22 @@
 
 .svc-root .ft-cta .cta-content {
     text-align: center;
-    max-width: 600px;
+    max-width: 860px;
     margin: 0 auto;
 }
 
 .svc-root .ft-cta h2 {
     font-family: 'Alexandria', 'Montserrat', sans-serif;
-    font-size: 2.5rem;
+    font-size: 2rem;
+    line-height: 1.25;
     color: white;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .svc-root .ft-cta p {
     color: rgba(255, 255, 255, 0.8);
     font-size: 1.15rem;
-    margin-bottom: 30px;
+    margin-bottom: 26px;
 }
 
 .svc-root .ft-cta .cta-buttons {
@@ -1489,7 +1490,7 @@
 .svc-root .ve-service-featured { border-color: var(--color-accent); background: linear-gradient(to bottom, var(--color-accent-tint), #fff); }
 .svc-root .ve-service-badge {
     position: absolute; top: -13px; left: 50%; transform: translateX(-50%); padding: 5px 20px; border-radius: 20px;
-    background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark)); color: #fff; font-size: 0.8rem; font-weight: 600; white-space: nowrap;
+    background: linear-gradient(135deg, var(--color-brand-red), var(--color-brand-red-dark)); color: #fff; font-size: 0.8rem; font-weight: 600; white-space: nowrap;
 }
 .svc-root .ve-service-icon, .svc-root .ve-long-icon, .svc-root .ve-office-icon {
     display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin: 0 auto 16px;
@@ -1529,7 +1530,7 @@
 .svc-root .ve-process .section-title { color: #fff; }
 .svc-root .ve-timeline { display: flex; flex-direction: column; gap: 18px; max-width: 820px; margin: 36px auto 0; }
 .svc-root .ve-step { display: flex; align-items: flex-start; gap: 20px; padding: 22px 26px; border-radius: 16px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); }
-.svc-root .ve-step .step-number { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--color-accent); color: var(--color-navy-deep); font-weight: 700; font-size: 1.1rem; }
+.svc-root .ve-step .step-number { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--color-brand-red); color: #fff; font-weight: 700; font-size: 1.1rem; }
 .svc-root .ve-step h3 { color: #fff; font-size: 1.1rem; margin-bottom: 6px; }
 .svc-root .ve-step p { color: rgba(255, 255, 255, 0.85); line-height: 1.6; font-size: 0.95rem; }
 .svc-root .ve-requirements { padding: 70px 0; background: #f8fafc; }
@@ -1594,6 +1595,20 @@
 .svc-root .ve-services-grid.ve-services-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 @media (max-width: 1100px) { .svc-root .ve-services-grid.ve-services-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .svc-root .ve-services-grid.ve-services-grid-4 { grid-template-columns: 1fr; } }
+.svc-root .ve-carousel { position: relative; margin-top: 36px; }
+.svc-root .ve-services-grid.ve-services-carousel { display: flex; grid-template-columns: none; gap: 20px; margin-top: 0; padding: 10px 4px 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 4px; scrollbar-width: none; }
+.svc-root .ve-services-grid.ve-services-carousel::-webkit-scrollbar { display: none; }
+.svc-root .ve-services-grid.ve-services-carousel > .ve-service-card { flex: 0 0 calc((100% - 60px) / 4); scroll-snap-align: start; }
+.svc-root .ve-carousel-btn { position: absolute; top: 50%; z-index: 2; display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; margin-top: -21px; border: 0; border-radius: 50%; background: var(--color-accent); color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2); cursor: pointer; transition: transform 0.2s, opacity 0.2s; }
+.svc-root .ve-carousel-btn:hover:not(:disabled) { transform: scale(1.08); }
+.svc-root .ve-carousel-btn:disabled { background: #cbd5e1; color: #94a3b8; box-shadow: none; cursor: not-allowed; opacity: 0.7; }
+.svc-root .ve-carousel-btn svg { width: 22px; height: 22px; }
+.svc-root .ve-carousel-prev { left: -12px; }
+.svc-root .ve-carousel-next { right: -12px; }
+/* outside the cards, but never past the viewport edge */
+@media (min-width: 1280px) { .svc-root .ve-carousel-prev { left: max(-64px, calc(8px - (100vw - 1200px) / 2)); } .svc-root .ve-carousel-next { right: max(-64px, calc(8px - (100vw - 1200px) / 2)); } }
+@media (max-width: 1100px) { .svc-root .ve-services-grid.ve-services-carousel > .ve-service-card { flex-basis: calc((100% - 20px) / 2); } }
+@media (max-width: 640px) { .svc-root .ve-services-grid.ve-services-carousel > .ve-service-card { flex-basis: 100%; } .svc-root .ve-carousel-btn { top: 78px; width: 36px; height: 36px; margin-top: -18px; } .svc-root .ve-carousel-btn svg { width: 20px; height: 20px; } .svc-root .ve-carousel-prev { left: 4px; } .svc-root .ve-carousel-next { right: 4px; } }
 .svc-root .ve-step .step-number { margin: 0; width: 44px; min-width: 44px; height: 44px; font-size: 1.1rem; }
 .svc-root .ve-step .step-content { flex: 1; min-width: 0; text-align: left; }
 .svc-root .ve-step .step-content h3 { margin-bottom: 6px; font-size: 1.1rem; }
@@ -1613,3 +1628,28 @@
 @media (max-width: 768px) {
   .svc-root .ve-why .ft-benefits-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== Process sections: driving license (ghost-number cards) + visa extension (chevron flow) ===== */
+.svc-root .dl-timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 900px; margin: 36px auto 0; }
+.svc-root .dl-step { position: relative; overflow: hidden; display: block; padding: 30px 28px; border-radius: 18px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); }
+.svc-root .dl-step .step-number { position: absolute; top: -6px; right: 20px; display: block; width: auto; min-width: 0; height: auto; margin: 0; border-radius: 0; background: none; color: rgba(255, 255, 255, 0.1); font-size: 6.5rem; font-weight: 800; line-height: 1; pointer-events: none; }
+.svc-root .dl-step .step-content { position: relative; z-index: 1; }
+.svc-root .dl-step h3 { color: #fff; font-size: 1.15rem; margin-bottom: 8px; }
+.svc-root .dl-step p { color: rgba(255, 255, 255, 0.85); line-height: 1.6; font-size: 0.95rem; }
+
+.svc-root .ve-chevron-timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; max-width: 1120px; margin: 40px auto 0; }
+.svc-root .ve-chevron-step { display: block; }
+.svc-root .ve-chevron-step .step-number { display: flex; align-items: center; justify-content: center; width: 100%; min-width: 0; height: 54px; margin: 0 0 16px; border-radius: 0; background: var(--color-brand-red); color: #fff; font-size: 1.2rem; font-weight: 800; clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%, 20px 50%); }
+.svc-root .ve-chevron-step:first-child .step-number { clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%); border-radius: 27px 0 0 27px; }
+.svc-root .ve-chevron-step .step-content { padding: 0 8px; text-align: center; }
+.svc-root .ve-chevron-step h3 { color: #fff; font-size: 1.05rem; margin-bottom: 6px; }
+.svc-root .ve-chevron-step p { color: rgba(255, 255, 255, 0.85); line-height: 1.55; font-size: 0.92rem; }
+
+@media (max-width: 1000px) {
+  .svc-root .ve-chevron-timeline { grid-template-columns: 1fr; gap: 20px; max-width: 640px; }
+  .svc-root .ve-chevron-step { display: flex; align-items: flex-start; gap: 16px; }
+  .svc-root .ve-chevron-step .step-number, .svc-root .ve-chevron-step:first-child .step-number { flex-shrink: 0; width: 44px; height: 44px; margin: 0; border-radius: 50%; clip-path: none; font-size: 1.05rem; }
+  .svc-root .ve-chevron-step .step-content { padding: 0; text-align: left; }
+}
+@media (max-width: 640px) { .svc-root .dl-timeline { grid-template-columns: 1fr; } }
+

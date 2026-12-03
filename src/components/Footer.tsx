@@ -16,7 +16,7 @@ export function Footer({ footer, socials, contact }: Props) {
   const find = (icon: string) => socials.find((s) => s.icon === icon)?.href ?? '#'
 
   return (
-    <footer className="bg-navy pb-4 pt-12 text-white">
+    <footer className="bg-navy pt-12 text-white">
       <div className="mx-auto max-w-[1200px] px-4">
         <div className="mb-8 grid grid-cols-[repeat(auto-fit,minmax(min(250px,100%),1fr))] gap-8">
           <div>
@@ -25,6 +25,10 @@ export function Footer({ footer, socials, contact }: Props) {
             <div className={ITEM}><Icon name="whatsapp" /><a className={LINK} href={find('whatsapp')} target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
             <div className={ITEM}><Icon name="mail" /><a className={LINK} href={`mailto:${contact.email}`}>{contact.email}</a></div>
             <div className={ITEM}><Icon name="mapPin" /><span className="text-sm">{contact.location}</span></div>
+            <a href={find('whatsapp')} target="_blank" rel="noopener noreferrer"
+              className="mt-1 inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-5 py-2 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-navy-deep">
+              <Icon name="headphones" className="h-4 w-4" />{footer.freeConsult}
+            </a>
             <div className="mt-7 max-w-[260px] border-t border-white/10 pt-6">
               <AppLink href="/" className="flex items-center gap-3" aria-label="Fast Track Service">
                 <img src={logo} alt="" className="h-[50px] w-[50px] shrink-0 object-contain" />
@@ -35,6 +39,11 @@ export function Footer({ footer, socials, contact }: Props) {
                 </span>
               </AppLink>
               <p className="mt-3.5 text-[0.85rem] leading-snug text-mist/90">{footer.tagline}</p>
+              <a href={footer.dbd.href} target="_blank" rel="noopener noreferrer"
+                className="mt-4 flex items-center gap-3 rounded-[10px] border border-white/10 bg-gradient-to-br from-white/[0.08] to-white/[0.03] px-4 py-[0.7rem] text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:border-accent">
+                <Icon name="badgeCheck" className="h-6 w-6 shrink-0 text-accent" />{footer.dbd.label}
+                <Icon name="externalLink" className="ml-auto h-3.5 w-3.5 shrink-0 text-mist/60" />
+              </a>
             </div>
           </div>
 
@@ -79,23 +88,23 @@ export function Footer({ footer, socials, contact }: Props) {
               <span key={p} className="inline-flex h-[30px] items-center justify-center gap-1 whitespace-nowrap rounded-[5px] border border-white/10 bg-white/[0.07] px-3 text-xs font-bold tracking-wider text-[#c9d1d9] transition-all hover:border-accent/40 hover:text-accent">
                 {p === 'Bank' && <Icon name="bank" className="h-4 w-4 opacity-80" />}
                 {p === 'Crypto' && <Icon name="crypto" className="h-4 w-4 opacity-80" />}
-                {p === 'Mastercard' ? (
-                  <span className="flex"><span className="h-3.5 w-3.5 rounded-full bg-[#eb001b]" /><span className="-ml-1.5 h-3.5 w-3.5 rounded-full bg-[#f79e1b] opacity-90" /></span>
-                ) : p}
+                {p === 'QR Code' && <Icon name="qr" className="h-4 w-4 opacity-80" />}
+                {p}
               </span>
             ))}
           </div>
           <span className="flex items-center gap-1 text-[0.7rem] italic text-gray-500"><Icon name="lock" className="h-3 w-3" />{footer.secure}</span>
         </div>
 
-        <div className="border-t border-gray-700 pt-4 text-center text-[0.9rem] text-accent">
-          <p>
-            {footer.copyright}
-            {footer.legal.map((l) => (
-              <span key={l.label}> | <AppLink href={l.href} className="hover:underline">{l.label}</AppLink></span>
-            ))}
-          </p>
-        </div>
+      </div>
+
+      <div className="bg-brand-red py-3 text-center text-[0.9rem] text-white">
+        <p className="mx-auto max-w-[1200px] px-4">
+          {footer.copyright}
+          {footer.legal.map((l) => (
+            <span key={l.label}> | <AppLink href={l.href} className="hover:underline">{l.label}</AppLink></span>
+          ))}
+        </p>
       </div>
     </footer>
   )

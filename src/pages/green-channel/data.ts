@@ -5,13 +5,13 @@ const WA = 'https://wa.me/66955784906'
 export const fastTrack = {
   hero: {
     badge: 'Official Airport VIP Service',
-    title: 'Fast Track Phuket Airport',
+    title: 'Fast Track Thailand',
     text: 'VIP immigration service at Phuket International Airport (HKT) with priority lane access and meet & greet assistance for fast passport control. It is available for international arrivals and departures.',
     whatsapp: { label: 'Book on WhatsApp', href: `${WA}?text=Hi!%20I%20need%20Fast%20Track%20service%20at%20Phuket%20Airport` },
     call: { label: 'Call Us', href: 'tel:+66955784906' },
   },
   what: {
-    title: 'What is Fast Track at Phuket Airport?',
+    title: 'What is Fast Track in Thailand?',
     text: 'Fast Track at Phuket Airport is a premium airport service that allows you to bypass long queues at immigration and passport control at Phuket International Airport (HKT). Our personal assistant meets you at the aircraft door or at the terminal entrance and guides you through all airport procedures via dedicated priority lanes.',
   },
   keyFacts: {
@@ -31,13 +31,13 @@ export const fastTrack = {
     title: 'Fast Track Phuket Airport Price',
     subtitle: 'Choose the service that fits your needs',
     items: [
-      { icon: 'plane', title: 'Arrival Fast Track', text: 'Personal meet at the gate, express immigration, baggage help and exit assistance.', price: '3,900 ฿', features: 'Meet at gate • VIP immigration • Luggage help' },
-      { icon: 'takeoff', title: 'Departure Fast Track', text: 'Meet at the terminal, check-in support, priority security and immigration.', price: '3,900 ฿', features: 'Priority check-in • Fast security • VIP lane' },
+      { icon: 'plane', title: 'Arrival Fast Track', text: 'Personal meet at the gate, express immigration, baggage help and exit assistance.', price: 'Start from 3,900 ฿', features: 'Meet at gate • VIP immigration • Luggage help' },
+      { icon: 'takeoff', title: 'Departure Fast Track', text: 'Meet at the terminal, check-in support, priority security and immigration.', price: 'Start from 3,900 ฿', features: 'Priority check-in • Fast security • VIP lane' },
       { icon: 'luggage', title: 'Buggy & Luggage Handling', text: 'Luggage handling and buggy service through the airport, available with or without Fast Track.', price: 'from 1,000 ฿', features: 'Buggy service • Luggage handling • Easy movement' },
     ] as { icon: IconName; title: string; text: string; price: string; features: string; popular?: boolean }[],
   },
   benefits: {
-    title: 'Why choose Fast Track at Phuket Airport?',
+    title: 'Why choose Fast Track in Thailand?',
     items: [
       { icon: 'timer', title: 'Save Time', text: 'Skip queues that can take 30-60 minutes. Get through in under 10 minutes.' },
       { icon: 'user', title: 'Personal Assistant', text: 'English and Russian speaking staff to guide you through every step.' },
@@ -90,14 +90,14 @@ export const fastTrack = {
     title: 'Frequently Asked Questions',
     items: [
       { q: 'What is Fast Track at Phuket Airport?', a: 'Fast Track at Phuket Airport is a VIP service that lets you skip immigration and customs queues. A personal assistant meets you at the aircraft and guides you through dedicated fast lanes, reducing wait time from 30-60 minutes to under 10 minutes.' },
-      { q: 'How much does Fast Track cost at Phuket Airport?', a: 'Arrival Fast Track and Departure Fast Track at Phuket Airport are each 3,900 THB. Buggy service and luggage handling start from 1,000 THB. Prices include personal assistance.' },
+      { q: 'How much does Fast Track cost at Phuket Airport?', a: 'Arrival Fast Track and Departure Fast Track at Phuket Airport each start from 3,900 THB. Buggy service and luggage handling start from 1,000 THB. Prices include personal assistance.' },
       { q: 'Do I need to book Phuket Airport Fast Track in advance?', a: 'Yes, we recommend booking Phuket Airport Fast Track at least 24 hours before your flight. During peak season (December-January), book 2-3 days ahead to guarantee availability.' },
       { q: 'Is Fast Track available for all flights at Phuket Airport?', a: 'Yes, Fast Track service works for all airlines operating at Phuket International Airport — both domestic and international flights, 24/7. We track all flights in real-time and adjust for delays at no extra charge.' },
       { q: 'Can Fast Track help with visa on arrival at Phuket Airport?', a: 'Absolutely! Our Phuket Airport Fast Track assistant will guide you through the visa on arrival process using the VIP fast lane, saving you even more time. Perfect for first-time visitors to Thailand.' },
       { q: 'Can I buy Fast Track at Phuket Airport on the spot?', a: 'It is not available for walk-in purchase at the airport. Fast Track must be booked in advance so our assistant can be ready at the gate when your flight lands. Contact us via WhatsApp at least 24 hours before arrival.' },
       { q: 'How long are the queues at Phuket Airport without Fast Track?', a: 'During peak season (November–March), immigration queues at Phuket Airport can reach 30–60 minutes or more, especially for international arrivals. With Fast Track, you pass through in under 10 minutes.' },
-      { q: 'What is the difference between Fast Track for arrival and departure?', a: 'Arrival Fast Track includes meet & greet at the aircraft, VIP immigration lane and luggage assistance. Departure Fast Track covers priority check-in, express security screening and fast immigration exit. Each costs 3,900 THB.' },
-      { q: 'Do you offer group discounts for Fast Track?', a: 'Yes. Our standard Fast Track is 3,900 THB, and for larger groups we can offer a lower per-person price depending on group size. Message us on WhatsApp with your group size for an exact quote.' },
+      { q: 'What is the difference between Fast Track for arrival and departure?', a: 'Arrival Fast Track includes meet & greet at the aircraft, VIP immigration lane and luggage assistance. Departure Fast Track covers priority check-in, express security screening and fast immigration exit. Each starts from 3,900 THB.' },
+      { q: 'Do you offer group discounts for Fast Track?', a: 'Yes. Our standard Fast Track starts from 3,900 THB, and for larger groups we can offer a lower per-person price depending on group size. Message us on WhatsApp with your group size for an exact quote.' },
     ],
   },
   guides: {

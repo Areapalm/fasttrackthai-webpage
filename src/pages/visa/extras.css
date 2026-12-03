@@ -106,3 +106,18 @@
 @media (max-width: 768px) {
   .vp .dtv-hero, .vp .rv-hero, .vp .edu-hero { min-height: 600px; }
 }
+
+/* Visa run: "what's included" — full-width navy strip (deliberately unlike the cards above) */
+.vr-included:has(.vr-guar) { padding: 0; background: linear-gradient(90deg, var(--color-navy-deep), var(--color-navy-mid, #0f3a78)); }
+.vr-guar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px 28px; padding: 34px 0; color: #fff; text-align: center; }
+.vr-guar-icon { display: none; }
+.vr-guar-body { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 26px; min-width: 0; }
+.vr-guar-eyebrow { margin: 0; padding-right: 26px; border-right: 1px solid rgba(255, 255, 255, 0.25); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); }
+.vr-guar h2 { margin: 0; text-align: left; font-size: 1.7rem; font-weight: 800; color: #fff; }
+.vr-guar-text { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--color-accent); }
+.vr-guar-text::before { content: '\2713'; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-right: 10px; border-radius: 50%; background: var(--color-accent); color: var(--color-navy-deep); font-size: 0.85rem; font-weight: 800; }
+@media (max-width: 640px) {
+  .vr-guar-body { flex-direction: column; gap: 8px; }
+  .vr-guar-eyebrow { padding: 0; border: 0; }
+  .vr-guar h2 { text-align: center; font-size: 1.5rem; }
+}

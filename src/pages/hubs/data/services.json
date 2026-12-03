@@ -3,8 +3,8 @@
   "kind": "services",
   "metaTitle": "Services in Phuket — Airport Fast Track, Driving License & Visa Extension - Fast Track Service",
   "description": "Airport Fast Track at Phuket, Bangkok (BKK, DMK) and Krabi, Thai driving license and 30-day visa extension in Phuket. Professional service with 24/7 support on WhatsApp.",
-  "title": "Services in Phuket",
-  "subtitle": "Airport Fast Track (BKK, DMK, HKT, KBV), Thai driving license and 30-day stamp extension — 24/7 on WhatsApp.",
+  "title": "Our Services",
+  "subtitle": "Airport Fast Track (BKK, DMK, HKT, KBV, USM), Thai driving license and 30-day stamp extension — 24/7 on WhatsApp.",
   "cards": [
     {
       "title": "Driving License",
@@ -15,10 +15,10 @@
         "Reliable"
       ],
       "button": "Learn More",
-      "href": "/services/driving-license-phuket"
+      "href": "/services/driving-license-bangkok"
     },
     {
-      "title": "Extension 30 Days",
+      "title": "Extension 30, 60, 90 Days",
       "text": "",
       "features": [
         "Professional",
@@ -71,10 +71,21 @@
       ],
       "button": "Learn More",
       "href": "/services/fast-track-krabi"
+    },
+    {
+      "title": "Fast Track Samui Airport (USM)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-samui"
     }
   ],
   "faq": {
-    "title": "Frequently Asked Questions — Our Services in Phuket",
+    "title": "Frequently Asked Questions — Our Services",
     "items": [
       {
         "q": "How do I book a service with Fast Track Service?",
@@ -102,7 +113,7 @@
       },
       {
         "q": "Which airports and cities do you cover?",
-        "a": "Airport Fast Track is available at Bangkok Suvarnabhumi (BKK), Bangkok Don Mueang (DMK), Phuket (HKT) and Krabi (KBV). Driving license and visa extension services are handled in Phuket."
+        "a": "Airport Fast Track is available at Bangkok Suvarnabhumi (BKK), Bangkok Don Mueang (DMK), Phuket (HKT), Krabi (KBV) and Samui (USM). Driving license and visa extension services are handled in Phuket."
       },
       {
         "q": "What if I need something that is not listed on this page?",

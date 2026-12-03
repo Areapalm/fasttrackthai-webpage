@@ -47,9 +47,9 @@ export function Header({ topBar, socials, nav, contact }: Props) {
   return (
     <header className="sticky top-0 z-[1000] shadow-[0_2px_10px_rgba(0,0,0,0.1)]">
       {/* Top bar */}
-      <div className={`overflow-hidden border-b border-gray-200 bg-white transition-all duration-300 ${scrolled ? 'max-h-0 border-b-0 py-0' : 'max-h-[60px] py-2'}`}>
+      <div className={`overflow-hidden border-b border-brand-red-dark bg-brand-red transition-all duration-300 ${scrolled ? 'max-h-0 border-b-0 py-0' : 'max-h-[60px] py-2'}`}>
         <div className="mx-auto flex max-w-[1200px] items-center justify-between px-4">
-          <div className="hidden items-center gap-2 text-sm font-medium text-navy md:flex">
+          <div className="hidden items-center gap-2 text-sm font-medium text-white md:flex">
             <a href={tel(topBar.phone)}>{topBar.phone}</a>
             <span>|</span>
             <a href={`mailto:${topBar.email}`}>{topBar.email}</a>
@@ -58,7 +58,7 @@ export function Header({ topBar, socials, nav, contact }: Props) {
             <div className="flex items-center gap-3">
               {socials.filter((s) => s.icon !== 'telegram' && s.icon !== 'youtube').map((s) => (
                 <a key={s.label} href={s.href} title={s.label} aria-label={s.label} target="_blank" rel="noopener noreferrer"
-                  className="flex h-8 w-8 items-center justify-center text-navy transition-colors hover:text-accent">
+                  className="flex h-8 w-8 items-center justify-center text-white transition-colors hover:text-white/75">
                   <Icon name={s.icon} className="h-5 w-5" />
                 </a>
               ))}
@@ -66,13 +66,13 @@ export function Header({ topBar, socials, nav, contact }: Props) {
             <div className="flex items-center gap-2" aria-label={t('language')}>
               {LANGS.map((l) => (
                 <Link key={l} to={localizePath(basePath, l) as '/'} hrefLang={l}
-                  className={`rounded px-2 py-1 text-sm font-semibold transition-colors ${l === lang ? 'bg-accent text-white' : 'text-navy hover:bg-accent/10 hover:text-accent'}`}>
+                  className={`rounded px-2 py-1 text-sm font-semibold transition-colors ${l === lang ? 'bg-white text-brand-red' : 'text-white hover:bg-white/15'}`}>
                   {l.toUpperCase()}
                 </Link>
               ))}
             </div>
             {topBar.links.map((l) => (
-              <AppLink key={l.label} href={l.href} className="hidden text-sm font-medium uppercase text-navy transition-colors hover:text-accent md:block">{l.label}</AppLink>
+              <AppLink key={l.label} href={l.href} className="hidden text-sm font-medium uppercase text-white transition-colors hover:text-white/75 md:block">{l.label}</AppLink>
             ))}
           </div>
         </div>

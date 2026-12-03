@@ -37,6 +37,7 @@ import {
   Image as ImageLucide,
   Landmark,
   Bitcoin,
+  QrCode,
   Crown,
   Headset,
   Award,
@@ -226,7 +227,7 @@ const lucideIcons = {
   luggage: Luggage, mail: Mail, mapPin: MapPin, menu: Menu, message: MessageCircle, moon: Moon,
   phone: Phone, plane: Plane, radar: Radar, rocket: Rocket, route: Route, send: Send,
   shield: ShieldCheck, star: Star, ticket: Ticket, timer: Timer, users: Users, close: X,
-  zap: Zap, lock: Lock, image: ImageLucide, bank: Landmark, crown: Crown, key: Key, takeoff: PlaneTakeoff, target: Target, user: User, smile: Smile, scale: Scale, alert: CircleAlert, globe: Globe, alarm: AlarmClock, clipboard: ClipboardList, headset: Headset, award: Award, crypto: Bitcoin,
+  zap: Zap, lock: Lock, image: ImageLucide, bank: Landmark, crown: Crown, key: Key, takeoff: PlaneTakeoff, target: Target, user: User, smile: Smile, scale: Scale, alert: CircleAlert, globe: Globe, alarm: AlarmClock, clipboard: ClipboardList, headset: Headset, award: Award, crypto: Bitcoin, qr: QrCode,
   lightbulb: Lightbulb, warning: TriangleAlert, bed: BedDouble, smartphone: Smartphone, waves: Waves, ruler: Ruler, languages: Languages, shower: ShowerHead, wifi: Wifi, flame: Flame, passport: Stamp, sparkles: Sparkles, home: House, bus: Bus, party: PartyPopper, siren: Siren, shieldCheck: ShieldCheck, utensils: Utensils, leaf: Leaf, clapper: Clapperboard, building: Building2, chef: ChefHat, headphones: Headphones, compass2: Compass, packageIcon: Package, gem: Gem, anchor: Anchor, sailboat: Sailboat, palm: TreePalm, scroll: ScrollText, sun: Sun, sliders: SlidersHorizontal, thumbsUp: ThumbsUp, settings: Settings, sunrise: Sunrise, brain: Brain, exchange: ArrowLeftRight, fish: Fish, trend: TrendingUp, cocktail: Martini, refresh: RefreshCw, bike: Bike, graduation: GraduationCap, hourglass: Hourglass, map: Map, dollar: DollarSign, music: Music, video: Video, mic: Mic, wrench: Wrench, search: Search, printer: Printer, scissors: Scissors, palette: Palette, dumbbell: Dumbbell, flower: Flower2, bell: Bell, truck: Truck, shirt: Shirt, hospital: Hospital, laptop: Laptop, creditCard: CreditCard, camera: Camera, wallet: Wallet, ship: Ship, footprints: Footprints, mountain: Mountain, cloudSun: CloudSun, ban: Ban, link: Link, eye: Eye, gift: Gift, cake: Cake, medal: Medal, trophy: Trophy, stethoscope: Stethoscope, droplets: Droplets, snowflake: Snowflake, wind: Wind, monitor: Monitor, churchIcon: Church, paw: PawPrint, shuffle: Shuffle, pencil: Pencil, fileCheck: FileCheck, gamepad: Gamepad2, volume: Volume2, chevronRight: ChevronRight, chevronLeft: ChevronLeft, bath: Bath, fuel: Fuel, gauge: Gauge, parking: ParkingCircle, tent: Tent, binoculars: Binoculars, umbrella: Umbrella, hotel: Hotel, share: Share2, mapPinned: MapPinned, calendarDays: CalendarDays, userCheck: UserCheck, badgeCheck: BadgeCheck, receipt: Receipt, checkCircle: CircleCheck, xCircle: CircleX, plus: Plus, minus: Minus, download: Download, externalLink: ExternalLink, fan: Fan, sofa: Sofa, tv: Tv, dog: Dog, baby2: Baby, pin: MapPin, bone: Bone, church: Church, landmark: Landmark,
 } satisfies Record<string, LucideIcon>
 

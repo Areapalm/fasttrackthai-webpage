@@ -11,6 +11,9 @@
   --color-accent-hover: #3fa5e0;
   --color-accent-dark: #0369a1;   /* accent text on light backgrounds (AA contrast) */
   --color-accent-tint: #e0f2fe;   /* very light accent surface */
+  --color-brand-red-dark: #c41818; /* darker red: gradients, red text on light backgrounds */
+  --color-brand-red: #f02020;     /* logo red — use sparingly: warnings, small marks */
+  --color-gold: #f5c542;          /* warm yellow — highlight text on navy */
   --color-on-accent: #002050;     /* text/icons placed on accent (navy) */
   --color-wa-from: #25d366;       /* WhatsApp button gradient */
   --color-wa-to: #128c7e;
