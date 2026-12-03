@@ -1,0 +1,12 @@
+{
+  "name": "fasttrackthai-webpage",
+  "compatibility_date": "2026-08-15",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "fasttrack-visathai.com", "custom_domain": true },
+    { "pattern": "www.fasttrack-visathai.com", "custom_domain": true }
+  ]
+}
