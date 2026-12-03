@@ -1,0 +1,3296 @@
+[
+  {
+    "t": "main",
+    "a": {
+      "className": "ve-page fast-track-page"
+    },
+    "c": [
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-hero ft-hero"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "ve-hero-bg ft-hero-bg"
+            }
+          },
+          {
+            "t": "div",
+            "a": {
+              "className": "ve-hero-image ft-hero-image"
+            },
+            "c": [
+              {
+                "t": "img",
+                "a": {
+                  "alt": "Visa Extension in Thailand — Stay Longer in Thailand (30, 60, 90 Days)"
+                }
+              }
+            ]
+          },
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-hero-content ft-hero-content"
+                },
+                "c": [
+                  {
+                    "t": "span",
+                    "a": {
+                      "className": "ve-badge hero-badge"
+                    },
+                    "c": [
+                      "Visa Service · Pattaya, Bangkok, Phuket"
+                    ]
+                  },
+                  {
+                    "t": "h1",
+                    "c": [
+                      "Visa Extension in Thailand — Stay Longer in Thailand (30, 60, 90 Days)"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "a": {
+                      "className": "ve-hero-subtitle"
+                    },
+                    "c": [
+                      "We extend your tourist stamp, TR visa, DTV and long-term Non-O visas at Immigration offices in Pattaya, Bangkok, Phuket. Full document preparation, government fee included, no queues — about 30 minutes on site."
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-hero-price"
+                    },
+                    "c": [
+                      {
+                        "t": "span",
+                        "a": {
+                          "className": "price-from"
+                        },
+                        "c": [
+                          "from"
+                        ]
+                      },
+                      {
+                        "t": "span",
+                        "a": {
+                          "className": "price-amount"
+                        },
+                        "c": [
+                          "5,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "span",
+                        "a": {
+                          "className": "price-note"
+                        },
+                        "c": [
+                          "government fee included"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-hero-buttons hero-buttons"
+                    },
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                          "target": "_blank",
+                          "rel": "noopener",
+                          "className": "btn-primary"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          "                        Ask in WhatsApp                    "
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-what ft-what"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "c": [
+                  "What is a Visa Extension in Thailand?"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-what-text ft-what-content"
+                },
+                "c": [
+                  {
+                    "t": "p",
+                    "c": [
+                      "A visa extension lets you legally stay in Thailand longer without leaving the country. Immigration offices in Pattaya, Bangkok, Phuket accept extensions for the 30-day stamp, tourist (TR) visas, DTV, and long-term Non-Immigrant O visas — but each has different documents, timing and fees."
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "We handle the entire process for you: prepare every document, submit TM30 if needed, pay the government fee on your behalf, and accompany you to the Immigration Office (Pattaya, Bangkok, Phuket). The standard 30-day stamp extension takes about 30 minutes on site."
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "For tourist stamps you can apply any working day before your stamp expires. For long-term Non-O extensions, applications open 30 days before expiry — start preparing earlier."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-key-facts ft-key-facts",
+          "aria-labelledby": "ve-key-facts-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ve-key-facts-heading",
+                  "className": "ve-key-facts-title ft-key-facts-title"
+                },
+                "c": [
+                  {
+                    "t": "span",
+                    "a": {
+                      "className": "ve-key-facts-icon ft-key-facts-icon",
+                      "aria-hidden": "true"
+                    },
+                    "c": [
+                      {
+                        "e": "key"
+                      }
+                    ]
+                  },
+                  "\n                Visa Extension Phuket — Key Facts            "
+                ]
+              },
+              {
+                "t": "ul",
+                "a": {
+                  "className": "ve-key-facts-list ft-key-facts-list"
+                },
+                "c": [
+                  {
+                    "t": "li",
+                    "c": [
+                      "Stamp / TR extension at Immigration (Pattaya, Bangkok, Phuket) — from 5,000 ฿ all-inclusive"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "DTV in-country extension +180 days — 18,000 ฿"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Non-O Marriage / Retirement 1-year extension — from 50,000 ฿"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Border Run alternative if extension is not for you — from 4,500 ฿"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Government fee paid by us on your behalf"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Documents prepared by our team — you do not fill anything yourself"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "No queues — direct processing at Immigration (Pattaya, Bangkok, Phuket) (~30 min)"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Full support, English-speaking team, guaranteed extension"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-services",
+          "id": "ve-pricing"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Visa Extensions We Process"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Pick the option that matches your visa type — we will confirm in WhatsApp before booking"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-services-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-service-card ve-service-featured"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-badge"
+                        },
+                        "c": [
+                          "Most popular"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "passport"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Stamp / Tourist Visa (TR) Extension"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-subtitle"
+                        },
+                        "c": [
+                          "+30, 60, 90 days · Pattaya, Bangkok, Phuket"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-price"
+                        },
+                        "c": [
+                          "from 5,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-note"
+                        },
+                        "c": [
+                          "All inclusive · ~30 minutes"
+                        ]
+                      },
+                      {
+                        "t": "ul",
+                        "a": {
+                          "className": "ve-service-features"
+                        },
+                        "c": [
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " For visa-exempt 30/60-day stamps and TR visas"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Adds 30, 60 or 90 days to your current stay"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Government fee (1,900 ฿) included in our price"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " TM30 registration if missing — included"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Apply any working day before stamp expires"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Full document prep — bring only your passport"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                          "target": "_blank",
+                          "rel": "noopener",
+                          "className": "ve-service-btn"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          "                        Book stamp extension                    "
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-service-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "globe"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "DTV Visa Extension"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-subtitle"
+                        },
+                        "c": [
+                          "+180 days inside Thailand"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-price"
+                        },
+                        "c": [
+                          "18,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-note"
+                        },
+                        "c": [
+                          "For existing DTV holders"
+                        ]
+                      },
+                      {
+                        "t": "ul",
+                        "a": {
+                          "className": "ve-service-features"
+                        },
+                        "c": [
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " For Destination Thailand Visa (DTV) holders"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " One-time in-country extension of 180 days"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Government fee included"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Apply at Immigration (Pattaya, Bangkok, Phuket) before your 180-day entry expires"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " No need to leave Thailand for a border bounce"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                          "target": "_blank",
+                          "rel": "noopener",
+                          "className": "ve-service-btn"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          "                        Book DTV extension                    "
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/phuket-visa-service/dtv-visa-thailand",
+                          "className": "ve-service-link"
+                        },
+                        "c": [
+                          "\n                        About the DTV visa →                    "
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-service-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "bus"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Border Run / Visa Run"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-subtitle"
+                        },
+                        "c": [
+                          "New stamp via border crossing"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-service-price"
+                        },
+                        "c": [
+                          "from 4,500 ฿"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "a": {
+                          "className": "ve-service-note"
+                        },
+                        "c": [
+                          "Same-day option available"
+                        ]
+                      },
+                      {
+                        "t": "ul",
+                        "a": {
+                          "className": "ve-service-features"
+                        },
+                        "c": [
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " When you cannot extend at immigration anymore"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Phuket → Ranong / Satun / Penang routes"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Transport, guide and border assistance included"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " New 30 / 60-day stamp on return entry"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "16",
+                                  "height": "16",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "#25D366",
+                                  "strokeWidth": "3",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M20 6L9 17l-5-5"
+                                    }
+                                  }
+                                ]
+                              },
+                              " Suitable when you have already used your stamp extension"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+do+a+border+run+from+Phuket.",
+                          "target": "_blank",
+                          "rel": "noopener",
+                          "className": "ve-service-btn"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          "Ask about border run"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-longterm",
+          "aria-labelledby": "ve-long-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ve-long-heading",
+                  "className": "section-title"
+                },
+                "c": [
+                  "Long-Term Visa Extensions (Non-O · 1 year)"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Annual extensions of Marriage and Retirement visas at Immigration (Pattaya, Bangkok, Phuket) · 50,000 ฿"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-long-grid"
+                },
+                "c": [
+                  {
+                    "t": "article",
+                    "a": {
+                      "className": "ve-long-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "heart"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Non-O Marriage Extension"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Annual 1-year extension of a Non-O visa based on marriage to a Thai citizen. Requires 400,000 THB in a Thai bank for at least 2 months or proof of monthly income of 40,000 THB+. Apply 30 days before current visa expires."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-price"
+                        },
+                        "c": [
+                          "50,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-actions"
+                        },
+                        "c": [
+                          {
+                            "t": "a",
+                            "a": {
+                              "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                              "target": "_blank",
+                              "rel": "noopener",
+                              "className": "ve-service-btn"
+                            },
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "20",
+                                  "height": "20",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                    }
+                                  }
+                                ]
+                              },
+                              "                            Ask in WhatsApp                        "
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "article",
+                    "a": {
+                      "className": "ve-long-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "palm"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Non-O Retirement Extension"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Annual 1-year extension of a Non-O visa for foreigners aged 50+. Requires 800,000 THB in a Thai bank for at least 2 months, or proof of monthly income of 65,000 THB+, or a combined formula. Apply 30 days before expiry."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-price"
+                        },
+                        "c": [
+                          "50,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-long-actions"
+                        },
+                        "c": [
+                          {
+                            "t": "a",
+                            "a": {
+                              "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                              "target": "_blank",
+                              "rel": "noopener",
+                              "className": "ve-service-btn"
+                            },
+                            "c": [
+                              {
+                                "t": "svg",
+                                "a": {
+                                  "width": "20",
+                                  "height": "20",
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor",
+                                  "aria-hidden": "true"
+                                },
+                                "c": [
+                                  {
+                                    "t": "path",
+                                    "a": {
+                                      "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                    }
+                                  }
+                                ]
+                              },
+                              "                            Ask in WhatsApp                        "
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-long-other"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-long-other-text"
+                    },
+                    "c": [
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Elite (Privilege) and Non-B Visas"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Elite (Privilege) holders work with the program directly — we accompany you with paperwork on request. Non-B (business) extensions depend on the company and work permit — write to us in WhatsApp with your situation and we will quote you."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "a",
+                    "a": {
+                      "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                      "target": "_blank",
+                      "rel": "noopener",
+                      "className": "ve-service-btn ve-service-btn-gold"
+                    },
+                    "c": [
+                      "\n                    Ask about Elite / Non-B                "
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-compare ft-compare",
+          "aria-labelledby": "ve-compare-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ve-compare-heading",
+                  "className": "section-title"
+                },
+                "c": [
+                  "Visa Extension vs Border Run — Which Is Right for You?"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Both legally extend your stay. Pick by your visa type, time on the ground and budget."
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-compare-table-wrap ft-compare-table-wrap"
+                },
+                "c": [
+                  {
+                    "t": "table",
+                    "a": {
+                      "className": "ve-compare-table ft-compare-table"
+                    },
+                    "c": [
+                      {
+                        "t": "thead",
+                        "c": [
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col"
+                                },
+                                "c": [
+                                  "Criterion"
+                                ]
+                              },
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col",
+                                  "className": "ve-compare-th-us ft-compare-th-vip"
+                                },
+                                "c": [
+                                  "Visa Extension"
+                                ]
+                              },
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col"
+                                },
+                                "c": [
+                                  "Border Run"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "tbody",
+                        "c": [
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Where it happens"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "Phuket Immigration Office"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "Border crossing (Ranong / Satun / Penang)"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Time required"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "~30 minutes"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "Half a day to full day"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Extra days received"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "+30, 60, 90 (stamp/TR) or +180 (DTV)"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "New 30 / 60-day stamp on re-entry"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Price"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "from 5,000 ฿"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "from 4,500 ฿"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "How many times allowed"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "Once per stamp / DTV entry"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "No formal limit (officer discretion)"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Need to leave Thailand"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "No"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "Yes"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Best for"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ve-compare-us ft-compare-vip"
+                                },
+                                "c": [
+                                  "You still have an extension available"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "c": [
+                                  "You already used the extension or want a new long stamp"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-process"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "How We Extend Your Visa in Thailand — 5 Steps"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-chevron-timeline"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-chevron-step"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-number"
+                        },
+                        "c": [
+                          "1"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-content"
+                        },
+                        "c": [
+                          {
+                            "t": "h3",
+                            "c": [
+                              "WhatsApp Consultation"
+                            ]
+                          },
+                          {
+                            "t": "p",
+                            "c": [
+                              "Send us a passport photo and your current stamp / visa. We confirm exactly what extension applies, the price and the date."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-chevron-step"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-number"
+                        },
+                        "c": [
+                          "2"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-content"
+                        },
+                        "c": [
+                          {
+                            "t": "h3",
+                            "c": [
+                              "Document Preparation"
+                            ]
+                          },
+                          {
+                            "t": "p",
+                            "c": [
+                              "We prepare TM7 form, TM30 (if needed), copies, photo and supporting papers. You do not fill anything yourself."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-chevron-step"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-number"
+                        },
+                        "c": [
+                          "3"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-content"
+                        },
+                        "c": [
+                          {
+                            "t": "h3",
+                            "c": [
+                              "Visit Immigration (Pattaya, Bangkok, Phuket)"
+                            ]
+                          },
+                          {
+                            "t": "p",
+                            "c": [
+                              "Pick-up or meeting at Phuket Immigration Office (Talat Yai). We accompany you, hand over the file and pay the government fee."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-chevron-step"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-number"
+                        },
+                        "c": [
+                          "4"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-content"
+                        },
+                        "c": [
+                          {
+                            "t": "h3",
+                            "c": [
+                              "Stamp Issued"
+                            ]
+                          },
+                          {
+                            "t": "p",
+                            "c": [
+                              "Standard stamp / TR extensions are issued the same day in about 30 minutes. Long-term Non-O extensions take 2–4 weeks (with under-consideration stamp)."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-chevron-step"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-number"
+                        },
+                        "c": [
+                          "5"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "step-content"
+                        },
+                        "c": [
+                          {
+                            "t": "h3",
+                            "c": [
+                              "Calendar & Reminders"
+                            ]
+                          },
+                          {
+                            "t": "p",
+                            "c": [
+                              "We brief you on the new expiry date, 90-day reporting (if applicable) and remind you when the next extension is due."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-requirements"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "What documents are needed to extend a visa in Thailand"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "We prepare and check everything — you only bring originals"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-req-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "1"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Passport"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Valid passport with at least 6 months remaining and a free page for the stamp."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "2"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Current TM6 / Stamp"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Photo of your latest entry stamp or DTV / Non-O sticker — used to confirm the extension type."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "3"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "TM30 Address Registration"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Confirmation of where you live in Phuket. We register TM30 for you if your hotel or landlord has not done it."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "4"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Photo 4×6 cm"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Recent passport-style photo, white background. We can take it for you in our office."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "5"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Bank documents (Non-O only)"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "For Marriage / Retirement extensions: Thai bank book, bank letter, statements showing 400,000 / 800,000 THB or income."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-req-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "req-number"
+                        },
+                        "c": [
+                          "6"
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Application Forms"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "TM7 (extension form) and supporting forms — fully filled in by us. You only sign."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-why ft-benefits"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Why Choose Fast Track Service for Visa Extension"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Phuket-based agency with a dedicated visa team — we work with Immigration in Pattaya, Bangkok, Phuket daily"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-why-grid ft-benefits-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "zap"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "About 30 minutes on site"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Standard stamp / TR extensions are processed quickly with our paperwork ready and our team escorting you."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "users"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "No queues"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "We file through the agent counter — you skip the public queue at Immigration (Pattaya, Bangkok, Phuket)."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "coins"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Fee included"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "The 1,900 THB government extension fee is already inside our stamp / TR extension price — no surprises."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "circleCheck"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Extension guaranteed"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "If the extension is not approved for any reason on our side, we refund our service fee."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Documents done for you"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "TM7, TM30, copies, photos — all prepared by our team. You only bring your passport."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-why-card ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-why-emoji benefit-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "message"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "English-speaking support"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Native English communication during the appointment and at the immigration counter."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-office"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Where We Process Your Visa Extension"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Phuket Provincial Immigration Office — we accompany you on site"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ve-office-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-office-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-office-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "landmark"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Phuket Immigration Office"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "482 Phuket Rd, Tambon Talat Yai, Mueang Phuket District, Phuket 83000"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-office-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-office-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "clock"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Working hours"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Mon–Fri 08:30 – 16:30 · closed on Thai public holidays"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ve-office-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ve-office-icon",
+                          "aria-hidden": "true"
+                        },
+                        "c": [
+                          {
+                            "e": "handshake"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Meeting point"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "You can meet us at the Immigration Office or in our Phuket office — pick-up from your hotel area is also available."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-faq ft-faq"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Visa Extension Thailand — Frequently Asked Questions"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "faq-list"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How much does a visa extension cost in Phuket?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Stamp / TR visa extension at Immigration (Pattaya, Bangkok, Phuket) — from 5,000 ฿ all-inclusive (government fee already inside). DTV in-country extension — 18,000 ฿. Non-O Marriage / Retirement annual extension — from 50,000 ฿. Border Run as an alternative — from 4,500 ฿."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How long does the visa extension take?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Standard stamp / TR / DTV extensions are usually issued the same day in about 30 minutes when our paperwork is ready. Non-O Marriage and Retirement extensions take 2–4 weeks officially, but you receive an under-consideration stamp on the same day."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "When should I apply for my extension?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "For a 30-day stamp or TR visa — any working day before your current stamp expires. For Non-O Marriage / Retirement and DTV — apply 30 days before expiry. We recommend contacting us at least 3–5 working days in advance to prepare documents calmly."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How do I extend a Thai visa by 30, 60 or 90 days?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "A tourist visa (TR) and visa-exempt entry can be extended at any Thai immigration office — in Phuket it is at 482 Phuket Rd, Talat Yai. File the TM7 form, passport copies, a 4×6 cm photo, TM30 registration and pay the 1,900 THB government fee on any working day before your current stamp expires. With us — 5,000 ฿ all-inclusive, no queues, about 30 minutes on site."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How do I extend my stay in Thailand by 30, 60 or 90 days in Phuket?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Visit Phuket Immigration Office (482 Phuket Rd, Talat Yai) on a working day before your stamp expires with your passport, a 4×6 cm photo, TM7 form, passport copies and TM30 registration. The government fee is 1,900 THB and the extension is usually issued the same day. If you book with us, just bring your passport — we prepare every document and the fee is included in our 5,000 ฿ price."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How do I extend my stay in Thailand by 7 days?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "A 7-day extension is an emergency stay permit available only after a standard 30-day extension and only with a valid reason — sickness (hospital letter), missed flight (ticket confirmation) or force majeure. It is filed at Immigration (Pattaya, Bangkok, Phuket) with the same 1,900 THB fee, but the decision is at the officer's discretion. Send us your situation in WhatsApp and we will assess the chance of approval."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How do I extend a Thai visa after 60 days?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "A Tourist Visa (TR) gives you 60 days, plus one 30-day extension at immigration — up to 90 days total. After that you have three options: (1) a border run for a fresh entry stamp, (2) switching to DTV, Non-O or another long-term visa, (3) leaving Thailand. We support all three — message us in WhatsApp with your current situation and we will recommend the best path."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "What documents do I need for a visa extension in Thailand?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "A passport with 6+ months validity, a 4×6 cm photo on white background, TM30 address registration confirmation, TM7 application form and passport copies. For Non-O Marriage / Retirement extensions you also need Thai bank documents showing 400,000 / 800,000 THB or proof of income. We prepare all forms — you only bring originals."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Can I extend a 30-day stamp twice?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "No. Each entry stamp can be extended only once for an additional 30 days at immigration. After that you need a new visa, a border run for a fresh stamp, or to leave Thailand. The only exception is a 7-day emergency extension granted with valid reason."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "What is the difference between visa extension and border run?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Extension is processed at Immigration (Pattaya, Bangkok, Phuket) without leaving Thailand (~30 minutes). Border run is a short trip outside Thailand for a fresh entry stamp — used when an extension is no longer available. We do both."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Do you handle Non-B / Elite visa extensions?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Elite (Privilege) holders are served directly by the Thailand Privilege program — we can support with paperwork. Non-B (business) depends on your company and work permit. Send us your situation in WhatsApp and we will quote."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Where is the Phuket Immigration Office located?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "482 Phuket Rd, Tambon Talat Yai, Mueang Phuket District, Phuket 83000 — Mon–Fri 08:30–16:30, closed on Thai public holidays. We meet you on site or pick you up from your hotel area."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Is the government fee included in your price?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Yes. The 1,900 THB government extension fee is already included in our price for stamp / TR / DTV extensions. For long-term Non-O extensions, government fees are also included in the 50,000 ฿ price."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "What if my extension is rejected?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "className": "faq-arrow",
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "For standard stamp / TR / DTV extensions we guarantee the result — if the extension is not approved due to anything on our side, we refund our service fee. Reasons outside our control (overstay, blacklisted passport) are explained before payment."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ve-cta ft-cta"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "cta-content"
+                },
+                "c": [
+                  {
+                    "t": "h2",
+                    "c": [
+                      "Ready to Extend Your Stay in Thailand?"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "Free consultation in WhatsApp — we reply within ~10 minutes"
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "cta-buttons"
+                    },
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi%21+I+want+to+extend+my+visa+in+Phuket.",
+                          "target": "_blank",
+                          "rel": "noopener",
+                          "className": "btn-whatsapp"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          "                        Ask in WhatsApp                    "
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

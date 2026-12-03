@@ -1,0 +1,123 @@
+.vp [class*="emoji"] svg, .vp [class*="-icon"] svg.lucide, .vp [class*="key-facts-icon"] svg { color: var(--color-accent); }
+.vp [class*="emoji"] > svg, .vp [class*="-icon"] > svg.lucide { width: 1em; height: 1em; }
+.vp li svg.lucide { color: #f97316; width: 0.95em; height: 0.95em; margin-left: 2px; }
+.vp .faq-question svg.lucide { color: inherit; }
+.vp [class*="-dtv-why"] { }
+
+/* Visa Run / Border Run */
+.vr-diff { padding: 48px 0; background: #fff; }
+.vr-diff .section-title { text-align: center; margin-bottom: 28px; }
+.vr-diff-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 860px; margin: 0 auto; }
+.vr-diff-card { text-align: center; padding: 32px 28px 30px; border: 2px solid; border-radius: 22px; background: #fff; box-shadow: 0 10px 30px rgba(30, 41, 90, 0.07); display: flex; flex-direction: column; align-items: center; }
+.vr-diff-card.vr-green { border-color: #4cb782; }
+.vr-diff-card.vr-indigo { border-color: #6366f1; }
+.vr-diff-icon { width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 36px; margin-bottom: 18px; }
+.vr-green .vr-diff-icon { background: linear-gradient(135deg, #d5f5e3, #b5ecce); color: #2f8f5b; }
+.vr-indigo .vr-diff-icon { background: linear-gradient(135deg, #e0e4ff, #cdd3fb); color: #4f46e5; }
+.vr-diff-icon svg { width: 1em; height: 1em; stroke-width: 2; }
+.vr-diff-card h3 { font-size: 1.35rem; font-weight: 700; color: #1b2233; margin: 0 0 12px; }
+.vr-diff-card p { color: #5b6477; font-size: 0.95rem; line-height: 1.6; margin: 0 0 20px; }
+.vr-diff-badge { display: inline-block; padding: 8px 20px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; margin-top: auto; }
+.vr-green .vr-diff-badge { background: #d7f5e4; color: #2f8f5b; }
+.vr-indigo .vr-diff-badge { background: #e3e7ff; color: #4338ca; }
+
+.vr-included { padding: 24px 0 56px; background: #fff; }
+.vr-incl-panel { max-width: 860px; margin: 0 auto; padding: 36px 40px 40px; border-radius: 28px; background: linear-gradient(135deg, #f0f7ff, #e6f2fd); }
+.vr-incl-panel h2 { text-align: center; font-size: 1.6rem; font-weight: 800; color: var(--color-navy-deep); margin: 0 0 24px; }
+.vr-incl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
+.vr-incl-item { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 12px; padding: 12px 16px; font-weight: 600; font-size: 0.95rem; color: #1b2233; }
+.vr-incl-check { color: #3fae7a; font-size: 20px; display: inline-flex; flex: none; }
+.vr-incl-check svg { width: 1em; height: 1em; }
+.vr-tips { margin-top: 28px; background: #fff; border-radius: 16px; border-left: 5px solid #eba33a; padding: 22px 26px 16px; }
+.vr-tips h3 { font-size: 1.1rem; font-weight: 700; color: #8a3f12; margin: 0 0 10px; }
+.vr-tips ul { list-style: none; padding: 0; margin: 0; }
+.vr-tips li { color: #5b6477; font-size: 0.95rem; padding: 5px 0; }
+
+@media (max-width: 768px) {
+  .vr-diff-grid, .vr-incl-grid { grid-template-columns: 1fr; gap: 20px; }
+  .vr-diff-card { padding: 28px 20px; }
+  .vr-incl-panel { padding: 28px 16px 28px; border-radius: 22px; }
+}
+.vp .vr-green .vr-diff-icon svg.lucide { color: #2f8f5b; }
+.vp .vr-indigo .vr-diff-icon svg.lucide { color: #4f46e5; }
+.vp .vr-incl-check svg.lucide { color: #3fae7a; width: 1em; height: 1em; margin: 0; }
+
+/* METV page helpers */
+.vr-incl-intro { text-align: center; color: #5b6477; font-size: 0.95rem; margin: -12px 0 20px; }
+.vr-incl-grid.vr-one { grid-template-columns: 1fr; }
+.vr-who { padding: 0 0 24px; background: #fff; }
+.vr-narrow p { text-align: center; color: #1b2233; font-size: 1rem; margin: 0; }
+.vr-narrow h2 { margin-bottom: 12px; }
+.vr-tips p { color: #5b6477; font-size: 0.95rem; line-height: 1.6; margin: 0 0 8px; }
+.vr-disclaimer { margin-top: 18px; font-size: 0.85rem; opacity: 0.8; }
+
+/* METV layout */
+.vp .vr-facts { padding: 64px 0; background: #f8fafc; }
+.vr-stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
+.vr-stat-card { background: #fff; border-radius: 16px; padding: 26px 22px; border-top: 4px solid var(--color-accent); box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.vr-stat-value { font-size: 2rem; font-weight: 800; color: var(--color-navy); line-height: 1.1; }
+.vr-stat-label { margin: 6px 0 12px; font-size: 0.78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-dark); }
+.vr-stat-card p { margin: 0; font-size: 0.92rem; line-height: 1.6; color: #64748b; }
+.vp .vr-who { padding: 64px 0; background: #fff; }
+.vr-split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; max-width: 960px; margin: 0 auto; }
+.vr-eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-dark); margin-bottom: 10px; }
+.vr-split-text h2 { font-size: 1.9rem; font-weight: 800; color: var(--color-navy); margin: 0 0 14px; line-height: 1.25; }
+.vr-split-text p { color: #64748b; font-size: 1.05rem; line-height: 1.7; margin: 0; }
+.vr-split-cards { display: grid; gap: 16px; }
+.vr-purpose-card { display: flex; gap: 16px; align-items: flex-start; padding: 22px 24px; border-radius: 16px; border: 1px solid; }
+.vr-purpose-card h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 700; color: var(--color-navy); }
+.vr-purpose-card p { margin: 0; font-size: 0.95rem; color: #64748b; }
+.vr-purpose-icon { font-size: 28px; display: inline-flex; flex: none; }
+.vr-yes { background: #f0faf4; border-color: #bfe8d0; }
+.vr-no { background: #fff5f5; border-color: #f4c7c7; }
+.vp .vr-yes .vr-purpose-icon svg.lucide { color: #2f8f5b; width: 1em; height: 1em; margin: 0; }
+.vp .vr-no .vr-purpose-icon svg.lucide { color: #d64545; width: 1em; height: 1em; margin: 0; }
+.vp .vr-docs .dtv-req-card h3 { margin: 0; font-size: 1.02rem; line-height: 1.45; }
+.vr-note { display: flex; gap: 16px; align-items: flex-start; margin: 32px auto 0; max-width: 860px; background: #fff; border-left: 5px solid #eba33a; border-radius: 14px; padding: 20px 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.vr-note h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 700; color: #8a3f12; }
+.vr-note p { margin: 0; color: #64748b; font-size: 0.95rem; line-height: 1.6; }
+.vp .vr-note-icon svg.lucide { color: #eba33a; width: 24px; height: 24px; margin: 0; }
+@media (max-width: 900px) { .vr-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .vr-split { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 560px) { .vr-stat-grid { grid-template-columns: 1fr; } }
+
+/* METV related links */
+.vp .vr-related { padding: 64px 0; background: #f8fafc; }
+.vr-link-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
+.vp a.vr-link-card { display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 26px 22px; border: 1px solid #e2e8f0; text-decoration: none; transition: all .3s ease; }
+.vp a.vr-link-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-color: var(--color-accent); }
+.vr-link-emoji { font-size: 30px; margin-bottom: 14px; }
+.vr-link-card h3 { margin: 0 0 8px; font-size: 1.08rem; font-weight: 700; color: var(--color-navy); }
+.vr-link-card p { margin: 0 0 16px; font-size: 0.92rem; line-height: 1.6; color: #64748b; }
+.vr-link-more { margin-top: auto; font-weight: 700; font-size: 0.9rem; color: var(--color-accent-dark); }
+@media (max-width: 900px) { .vr-link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .vr-link-grid { grid-template-columns: 1fr; } }
+
+/* METV icon badges */
+.vp .vr-icon-badge { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--color-accent-tint), var(--color-accent-tint)); font-size: 24px; flex: none; }
+.vp .vr-icon-badge svg.lucide { width: 1em; height: 1em; margin: 0; color: var(--color-accent-dark); stroke-width: 2; }
+.vp .dtv-key-facts-title .vr-icon-badge { margin-right: 4px; }
+.vp .vr-link-emoji.vr-icon-badge { width: 52px; height: 52px; font-size: 26px; margin-bottom: 16px; }
+.vr-tips li { display: flex; align-items: center; gap: 10px; }
+.vr-tips li svg { flex: none; width: 1.15em; height: 1.15em; color: #eba33a; }
+
+/* Same hero height on every visa page; content is centred vertically */
+.vp .dtv-hero, .vp .rv-hero, .vp .edu-hero { min-height: 540px; display: flex; align-items: center; }
+.vp .dtv-hero > .container, .vp .rv-hero > .container, .vp .edu-hero > .container { width: 100%; }
+@media (max-width: 768px) {
+  .vp .dtv-hero, .vp .rv-hero, .vp .edu-hero { min-height: 600px; }
+}
+
+/* Visa run: "what's included" — full-width navy strip (deliberately unlike the cards above) */
+.vr-included:has(.vr-guar) { padding: 0; background: linear-gradient(90deg, var(--color-navy-deep), var(--color-navy-mid, #0f3a78)); }
+.vr-guar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px 28px; padding: 34px 0; color: #fff; text-align: center; }
+.vr-guar-icon { display: none; }
+.vr-guar-body { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 26px; min-width: 0; }
+.vr-guar-eyebrow { margin: 0; padding-right: 26px; border-right: 1px solid rgba(255, 255, 255, 0.25); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); }
+.vr-guar h2 { margin: 0; text-align: left; font-size: 1.7rem; font-weight: 800; color: #fff; }
+.vr-guar-text { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--color-accent); }
+.vr-guar-text::before { content: '\2713'; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-right: 10px; border-radius: 50%; background: var(--color-accent); color: var(--color-navy-deep); font-size: 0.85rem; font-weight: 800; }
+@media (max-width: 640px) {
+  .vr-guar-body { flex-direction: column; gap: 8px; }
+  .vr-guar-eyebrow { padding: 0; border: 0; }
+  .vr-guar h2 { text-align: center; font-size: 1.5rem; }
+}

@@ -1,0 +1,37 @@
+{
+ "path": "/category/visa-guide",
+ "kind": "blog",
+ "metaTitle": "Visa Guide Archives - Fast Track Service",
+ "description": "",
+ "title": "Visa Guide",
+ "subtitle": "",
+ "cards": [
+  {
+   "title": "How To Extend Visa in Phuket (2026) — Complete Guide",
+   "href": "/how-to-extend-visa-in-phuket-2026-complete-guide",
+   "alt": "visa extension Phuket",
+   "date": "May 6, 2026",
+   "category": "Visa Guide",
+   "excerpt": "Your stamp is running out and you’re not ready to leave Phuket. Good news: in most cases you don’t have..."
+  },
+  {
+   "title": "Certificate of Residence in Phuket (TM.16): How to Get It in 2026",
+   "href": "/certificate-of-residence-phuket",
+   "alt": "Certificate of residence Phuket",
+   "date": "Apr 29, 2026",
+   "category": "Visa Guide",
+   "excerpt": "Opening a Thai bank account, getting a driving licence, or registering a vehicle in Phuket — all of these require..."
+  }
+ ],
+ "filters": [
+  "All",
+  "Travel Guides",
+  "Visa Guide"
+ ],
+ "filterHrefs": [
+  "/blog",
+  "/category/travel-guides",
+  "/category/visa-guide"
+ ],
+ "active": "Visa Guide"
+}

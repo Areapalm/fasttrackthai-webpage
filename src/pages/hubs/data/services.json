@@ -1,0 +1,124 @@
+{
+  "path": "/services",
+  "kind": "services",
+  "metaTitle": "Services in Phuket — Airport Fast Track, Driving License & Visa Extension - Fast Track Service",
+  "description": "Airport Fast Track at Phuket, Bangkok (BKK, DMK) and Krabi, Thai driving license and 30-day visa extension in Phuket. Professional service with 24/7 support on WhatsApp.",
+  "title": "Our Services",
+  "subtitle": "Airport Fast Track (BKK, DMK, HKT, KBV, USM), Thai driving license and 30-day stamp extension — 24/7 on WhatsApp.",
+  "cards": [
+    {
+      "title": "Driving License",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/driving-license-bangkok"
+    },
+    {
+      "title": "Extension 30, 60, 90 Days",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/visa-extension-phuket"
+    },
+    {
+      "title": "Fast Track Bangkok Airport (BKK)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-bangkok"
+    },
+    {
+      "title": "Fast Track Don Mueang Airport (DMK)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-don-mueang"
+    },
+    {
+      "title": "Fast Track Phuket Airport (HKT)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-phuket"
+    },
+    {
+      "title": "Fast Track Krabi Airport (KBV)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-krabi"
+    },
+    {
+      "title": "Fast Track Samui Airport (USM)",
+      "text": "",
+      "features": [
+        "Professional",
+        "24/7 Support",
+        "Reliable"
+      ],
+      "button": "Learn More",
+      "href": "/services/fast-track-samui"
+    }
+  ],
+  "faq": {
+    "title": "Frequently Asked Questions — Our Services",
+    "items": [
+      {
+        "q": "How do I book a service with Fast Track Service?",
+        "a": "Message us on WhatsApp with what you need, your dates and any useful details (flight number, arrival airport, passport nationality). We confirm the scope and price for that service, then coordinate everything with the same contact."
+      },
+      {
+        "q": "Can I combine several services in one request?",
+        "a": "Yes. Many clients book airport Fast Track on arrival and then a 30-day extension or a driving license during their stay. Describe the full picture and we align timing and pricing in one conversation."
+      },
+      {
+        "q": "Are there any hidden fees?",
+        "a": "No. You pay for the services you book at the price we quote before you confirm, and any government fee is stated clearly in that quote."
+      },
+      {
+        "q": "Which languages can I use with your team?",
+        "a": "We assist in English and Russian on WhatsApp and email so you can explain complex requests clearly."
+      },
+      {
+        "q": "Can I arrange services before I arrive in Thailand?",
+        "a": "Yes — and we recommend booking Fast Track and other time-sensitive services early. Send your flight details and we prepare everything before you land."
+      },
+      {
+        "q": "How do I choose the right service page from this list?",
+        "a": "Each card links to a dedicated page for that topic. If you are unsure, message us with a short description of your situation and we will point you to the correct service and handle booking."
+      },
+      {
+        "q": "Which airports and cities do you cover?",
+        "a": "Airport Fast Track is available at Bangkok Suvarnabhumi (BKK), Bangkok Don Mueang (DMK), Phuket (HKT), Krabi (KBV) and Samui (USM). Driving license and visa extension services are handled in Phuket."
+      },
+      {
+        "q": "What if I need something that is not listed on this page?",
+        "a": "Ask anyway. For visas such as the DTV, Retirement, Education and Multiple-Entry Tourist visa, see our Visa page. If we cannot help with your request ourselves, we will tell you honestly."
+      }
+    ]
+  }
+}

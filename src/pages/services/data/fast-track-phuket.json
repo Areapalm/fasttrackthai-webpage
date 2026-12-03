@@ -1,0 +1,2281 @@
+[
+  {
+    "t": "main",
+    "a": {
+      "className": "fast-track-page"
+    },
+    "c": [
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-hero"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "ft-hero-bg"
+            }
+          },
+          {
+            "t": "div",
+            "a": {
+              "className": "ft-hero-image"
+            },
+            "c": [
+              {
+                "t": "img",
+                "a": {
+                  "alt": "Fast Track Phuket Airport"
+                }
+              }
+            ]
+          },
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-hero-content"
+                },
+                "c": [
+                  {
+                    "t": "span",
+                    "a": {
+                      "className": "hero-badge"
+                    },
+                    "c": [
+                      {
+                        "e": "star"
+                      },
+                      " Official Airport VIP Service"
+                    ]
+                  },
+                  {
+                    "t": "h1",
+                    "c": [
+                      "Fast Track Thailand"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "VIP immigration service at Phuket International Airport (HKT) with priority lane access and meet & greet assistance for fast passport control. It is available for international arrivals and departures."
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "hero-buttons"
+                    },
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi!%20I%20need%20Fast%20Track%20service%20at%20Phuket%20Airport",
+                          "className": "btn-primary",
+                          "target": "_blank"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          " Book on WhatsApp "
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "tel:+66955784906",
+                          "className": "btn-secondary"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                                }
+                              }
+                            ]
+                          },
+                          " Call Us "
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-what"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-what-content"
+                },
+                "c": [
+                  {
+                    "t": "h2",
+                    "c": [
+                      "What is Fast Track in Thailand?"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "Fast Track at Phuket Airport is a premium airport service that allows you to bypass long queues at immigration and passport control at Phuket International Airport (HKT). Our personal assistant meets you at the aircraft door or at the terminal entrance and guides you through all airport procedures via dedicated priority lanes."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-key-facts",
+          "aria-labelledby": "ft-key-facts-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ft-key-facts-heading",
+                  "className": "ft-key-facts-title"
+                },
+                "c": [
+                  {
+                    "t": "span",
+                    "a": {
+                      "className": "ft-key-facts-icon",
+                      "aria-hidden": "true"
+                    },
+                    "c": [
+                      {
+                        "e": "key"
+                      }
+                    ]
+                  },
+                  " Key Facts About Fast Track Phuket Airport (HKT)"
+                ]
+              },
+              {
+                "t": "ul",
+                "a": {
+                  "className": "ft-key-facts-list"
+                },
+                "c": [
+                  {
+                    "t": "li",
+                    "c": [
+                      "Pass immigration in 5–10 minutes instead of 20–90 minutes"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Available for all international flights at HKT, 24/7"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Meet & greet at the gate or terminal entrance"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Priority immigration lane (no queues)"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Fast Track from ฿3,900"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "1,000+ Fast Track services completed"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "20 verified 5.0★ Google reviews"
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      "Operating in Phuket since 2021"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-services"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Fast Track Phuket Airport Price"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle"
+                },
+                "c": [
+                  "Choose the service that fits your needs"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-services-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-service-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "plane"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Arrival Fast Track"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Personal meet & greet at the aircraft. Express immigration and customs clearance. Assistance with luggage."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-price"
+                        },
+                        "c": [
+                          "Start from 3,500 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-features"
+                        },
+                        "c": [
+                          "Meet at gate • VIP immigration • Luggage help"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-service-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "takeoff"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Departure Fast Track"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Skip check-in queues. Priority security screening. Express immigration. Lounge access available."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-price"
+                        },
+                        "c": [
+                          "Start from 3,500 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-features"
+                        },
+                        "c": [
+                          "Priority check-in • Fast security • VIP lane"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-service-card popular"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "popular-badge"
+                        },
+                        "c": [
+                          "Popular"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "target"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Arrival + Departure"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Complete VIP experience for your entire trip. Fast Track on arrival and departure with full assistance."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-price"
+                        },
+                        "c": [
+                          "Start from 6,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-features"
+                        },
+                        "c": [
+                          "Best value • Full coverage • 24/7 support"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-service-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "car"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h3",
+                        "c": [
+                          "Fast Track + Transfer"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Combine Fast Track with private airport transfer. Seamless journey from plane to your hotel."
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-price"
+                        },
+                        "c": [
+                          "Start from 5,000 ฿"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "service-features"
+                        },
+                        "c": [
+                          "All inclusive • Private car • Door to door"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-benefits"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Why choose Fast Track in Thailand?"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-benefits-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "timer"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "Save Time"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Skip queues that can take 30-60 minutes. Get through in under 10 minutes."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "user"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "Personal Assistant"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "English and Russian speaking staff to guide you through every step."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "star"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "VIP Treatment"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Dedicated fast lanes for immigration and security checkpoints."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "luggage"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "Luggage Help"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Porter service included. We handle your bags from start to finish."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "smile"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "Stress-Free"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "No confusion, no waiting. Start your vacation immediately."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-benefit-card"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "benefit-icon"
+                        },
+                        "c": [
+                          {
+                            "e": "moon"
+                          }
+                        ]
+                      },
+                      {
+                        "t": "h4",
+                        "c": [
+                          "24/7 Available"
+                        ]
+                      },
+                      {
+                        "t": "p",
+                        "c": [
+                          "Service available for all flights, any time of day or night."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-compare",
+          "aria-labelledby": "ft-compare-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ft-compare-heading",
+                  "className": "section-title"
+                },
+                "c": [
+                  "Fast Track vs Regular Immigration at Phuket Airport"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "section-subtitle ft-compare-subtitle"
+                },
+                "c": [
+                  "Compare waiting times, service, and overall experience"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-compare-table-wrap"
+                },
+                "c": [
+                  {
+                    "t": "table",
+                    "a": {
+                      "className": "ft-compare-table"
+                    },
+                    "c": [
+                      {
+                        "t": "thead",
+                        "c": [
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col"
+                                },
+                                "c": [
+                                  "Feature"
+                                ]
+                              },
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col"
+                                },
+                                "c": [
+                                  "Regular Immigration"
+                                ]
+                              },
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "col",
+                                  "className": "ft-compare-th-vip"
+                                },
+                                "c": [
+                                  "Fast Track VIP"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "tbody",
+                        "c": [
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Average Wait Time"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "45–150 minutes"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Under 5 minutes ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Immigration Lane"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "Standard Public Queue"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Priority / Diplomatic Window ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Personal Greeting"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Met at gate with name sign ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Baggage Assistance"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ Self-service"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Porter Available ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Flight Monitoring"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "24/7 Real-time Tracking ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Delay Rebooking"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Free Rebooking ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Support Channel"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "WhatsApp Until Completion ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "Transfer Coordination"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "Taxi / Driver Arrangement ✓"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "t": "tr",
+                            "c": [
+                              {
+                                "t": "th",
+                                "a": {
+                                  "scope": "row"
+                                },
+                                "c": [
+                                  "TDAC assistance"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-regular"
+                                },
+                                "c": [
+                                  "✕ None"
+                                ]
+                              },
+                              {
+                                "t": "td",
+                                "a": {
+                                  "className": "ft-compare-vip"
+                                },
+                                "c": [
+                                  "We fill it out for you ✓"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-worth-it",
+          "aria-labelledby": "ft-worth-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ft-worth-heading",
+                  "className": "section-title"
+                },
+                "c": [
+                  "When is Fast Track actually worth it?"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-worth-grid"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-worth-card ft-worth-yes"
+                    },
+                    "c": [
+                      {
+                        "t": "h3",
+                        "a": {
+                          "className": "ft-worth-card-title"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-worth-emoji",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "e": "scale"
+                              }
+                            ]
+                          },
+                          " When Fast Track is Worth It "
+                        ]
+                      },
+                      {
+                        "t": "ul",
+                        "a": {
+                          "className": "ft-worth-list"
+                        },
+                        "c": [
+                          {
+                            "t": "li",
+                            "c": [
+                              "Peak season (Nov–Mar)"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              "Multiple flights arriving at the same time"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              "Traveling with kids or older family members"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              "Short transfer time with re-check-in and baggage pickup"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-worth-card ft-worth-no"
+                    },
+                    "c": [
+                      {
+                        "t": "h3",
+                        "a": {
+                          "className": "ft-worth-card-title"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-worth-emoji",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "e": "alert"
+                              }
+                            ]
+                          },
+                          " When You May Not Need It "
+                        ]
+                      },
+                      {
+                        "t": "ul",
+                        "a": {
+                          "className": "ft-worth-list"
+                        },
+                        "c": [
+                          {
+                            "t": "li",
+                            "c": [
+                              "Late night or very early morning arrivals"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              "Low season (Sep–Oct)"
+                            ]
+                          },
+                          {
+                            "t": "li",
+                            "c": [
+                              "Light passenger traffic"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-ideal"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "ft-ideal-wrapper"
+                },
+                "c": [
+                  {
+                    "t": "h2",
+                    "c": [
+                      "Who Needs it?"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "a": {
+                      "className": "ft-ideal-subtitle"
+                    },
+                    "c": [
+                      "Travelers who want to skip the queues at the airport"
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "ft-ideal-grid"
+                    },
+                    "c": [
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "briefcase"
+                          },
+                          " Business travelers"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "users"
+                          },
+                          " Families with children"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "user"
+                          },
+                          " Elderly passengers"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "globe"
+                          },
+                          " First-time visitors"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "crown"
+                          },
+                          " VIP guests"
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "ideal-item"
+                        },
+                        "c": [
+                          {
+                            "e": "alarm"
+                          },
+                          " Anyone who values time"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-faq"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "className": "section-title"
+                },
+                "c": [
+                  "Frequently Asked Questions"
+                ]
+              },
+              {
+                "t": "div",
+                "a": {
+                  "className": "faq-list"
+                },
+                "c": [
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "What is Fast Track at Phuket Airport?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Fast Track at Phuket Airport is a VIP service that lets you skip immigration and customs queues. A personal assistant meets you at the aircraft and guides you through dedicated fast lanes, reducing wait time from 30-60 minutes to under 10 minutes."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How much does Fast Track cost at Phuket Airport?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Arrival Fast Track and Departure Fast Track at Phuket Airport each start from 3,900 THB. Prices include personal assistance. Contact us on WhatsApp with your flight details to confirm your booking."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Do I need to book Phuket Airport Fast Track in advance?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Yes, we recommend booking Phuket Airport Fast Track at least 24 hours before your flight. During peak season (December-January), book 2-3 days ahead to guarantee availability."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Is Fast Track available for all flights at Phuket Airport?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Yes, Fast Track service works for all airlines operating at Phuket International Airport — both domestic and international flights, 24/7. We track all flights in real-time and adjust for delays at no extra charge."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Can Fast Track help with visa on arrival at Phuket Airport?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Absolutely! Our Phuket Airport Fast Track assistant will guide you through the visa on arrival process using the VIP fast lane, saving you even more time. Perfect for first-time visitors to Thailand."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Can I buy Fast Track at Phuket Airport on the spot?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "It is not available for walk-in purchase at the airport. Fast Track must be booked in advance so our assistant can be ready at the gate when your flight lands. Contact us via WhatsApp at least 24 hours before arrival."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "How long are the queues at Phuket Airport without Fast Track?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "During peak season (November–March), immigration queues at Phuket Airport can reach 30–60 minutes or more, especially for international arrivals. With Fast Track, you pass through in under 10 minutes."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "What is the difference between Fast Track for arrival and departure?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Arrival Fast Track includes meet & greet at the aircraft, VIP immigration lane and luggage assistance. Departure Fast Track covers priority check-in, express security screening and fast immigration exit. Both start from 3,900 THB."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "faq-item"
+                    },
+                    "c": [
+                      {
+                        "t": "button",
+                        "a": {
+                          "className": "faq-question"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "c": [
+                              "Do you offer group discounts for Fast Track?"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "20",
+                              "height": "20",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M6 9l6 6 6-6"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "div",
+                        "a": {
+                          "className": "faq-answer"
+                        },
+                        "c": [
+                          {
+                            "t": "p",
+                            "c": [
+                              "Yes. Our standard Fast Track starts from 3,900 THB, and for larger groups we can offer a lower per-person price depending on group size. Message us on WhatsApp with your group size for an exact quote."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-related-guides",
+          "aria-labelledby": "ft-related-heading"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "h2",
+                "a": {
+                  "id": "ft-related-heading",
+                  "className": "section-title"
+                },
+                "c": [
+                  "Guides & tips"
+                ]
+              },
+              {
+                "t": "p",
+                "a": {
+                  "className": "ft-related-intro"
+                },
+                "c": [
+                  "Deeper reads on the airport, TDAC, and VIP options — useful context before you book."
+                ]
+              },
+              {
+                "t": "ul",
+                "a": {
+                  "className": "ft-related-list"
+                },
+                "c": [
+                  {
+                    "t": "li",
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/fast-track-phuket-airport-the-ultimate-guide-to-skipping-queues-in-2026",
+                          "className": "ft-related-link"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-related-link-text"
+                            },
+                            "c": [
+                              "Fast Track Phuket Airport: the ultimate guide (2026)"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "18",
+                              "height": "18",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M5 12h14M13 5l7 7-7 7"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/tdac-thailand-2026-how-to-fill-digital-arrival-card",
+                          "className": "ft-related-link"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-related-link-text"
+                            },
+                            "c": [
+                              "TDAC Thailand: how to fill the digital arrival card"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "18",
+                              "height": "18",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M5 12h14M13 5l7 7-7 7"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/is-fast-track-at-phuket-airport-worth-it-2026-experience",
+                          "className": "ft-related-link"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-related-link-text"
+                            },
+                            "c": [
+                              "Is Fast Track at Phuket Airport worth it? (2026)"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "18",
+                              "height": "18",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M5 12h14M13 5l7 7-7 7"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/phuket-airport-green-channel",
+                          "className": "ft-related-link"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-related-link-text"
+                            },
+                            "c": [
+                              "Phuket Airport Green Channel — what it is vs Fast Track"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "18",
+                              "height": "18",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M5 12h14M13 5l7 7-7 7"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "li",
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "/phuket-airport-priority-lane-vs-vip-immigration",
+                          "className": "ft-related-link"
+                        },
+                        "c": [
+                          {
+                            "t": "span",
+                            "a": {
+                              "className": "ft-related-link-text"
+                            },
+                            "c": [
+                              "Priority lane vs VIP immigration at Phuket Airport — explained"
+                            ]
+                          },
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "18",
+                              "height": "18",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2",
+                              "aria-hidden": "true"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M5 12h14M13 5l7 7-7 7"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "section",
+        "a": {
+          "className": "ft-cta"
+        },
+        "c": [
+          {
+            "t": "div",
+            "a": {
+              "className": "container"
+            },
+            "c": [
+              {
+                "t": "div",
+                "a": {
+                  "className": "cta-content"
+                },
+                "c": [
+                  {
+                    "t": "h2",
+                    "c": [
+                      "Ready to Skip the Airport Queues?"
+                    ]
+                  },
+                  {
+                    "t": "p",
+                    "c": [
+                      "Book your Fast Track at Phuket Airport now and start your trip stress-free"
+                    ]
+                  },
+                  {
+                    "t": "div",
+                    "a": {
+                      "className": "cta-buttons"
+                    },
+                    "c": [
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "https://wa.me/66955784906?text=Hi!%20I%20want%20to%20book%20Fast%20Track%20service",
+                          "className": "btn-whatsapp",
+                          "target": "_blank"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "24",
+                              "height": "24",
+                              "viewBox": "0 0 24 24",
+                              "fill": "currentColor"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                }
+                              }
+                            ]
+                          },
+                          " Book on WhatsApp "
+                        ]
+                      },
+                      {
+                        "t": "a",
+                        "a": {
+                          "href": "tel:+66955784906",
+                          "className": "btn-phone"
+                        },
+                        "c": [
+                          {
+                            "t": "svg",
+                            "a": {
+                              "width": "24",
+                              "height": "24",
+                              "viewBox": "0 0 24 24",
+                              "fill": "none",
+                              "stroke": "currentColor",
+                              "strokeWidth": "2"
+                            },
+                            "c": [
+                              {
+                                "t": "path",
+                                "a": {
+                                  "d": "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                                }
+                              }
+                            ]
+                          },
+                          " Call Us "
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

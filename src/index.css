@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+
+@theme {
+  /* ── Brand colours (CI) — navy from public/favicon.png + sky-blue accent ──
+     Single source of truth: change here and the whole site follows.
+     Use via Tailwind (bg-navy, text-accent, …), var(--color-*), or the .brand-* classes below. */
+  --color-navy: #003068;          /* logo navy — primary */
+  --color-navy-deep: #002050;     /* darker navy: gradients, footers, hero */
+  --color-navy-mid: #0a3d7d;      /* lighter navy: gradient ends, hovers */
+  --color-accent: #5bb8f0;        /* sky blue — accent / CTA fill */
+  --color-accent-hover: #3fa5e0;
+  --color-accent-dark: #0369a1;   /* accent text on light backgrounds (AA contrast) */
+  --color-accent-tint: #e0f2fe;   /* very light accent surface */
+  --color-brand-red-dark: #c41818; /* darker red: gradients, red text on light backgrounds */
+  --color-brand-red: #f02020;     /* logo red — use sparingly: warnings, small marks */
+  --color-gold: #f5c542;          /* warm yellow — highlight text on navy */
+  --color-on-accent: #002050;     /* text/icons placed on accent (navy) */
+  --color-wa-from: #25d366;       /* WhatsApp button gradient */
+  --color-wa-to: #128c7e;
+  --color-mist: #d9d9d9;
+  --color-page: #f8fafc;
+  --color-body: #333333;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Alexandria', 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Central brand classes ── */
+.brand-bg-navy { background: var(--color-navy); color: #fff; }
+.brand-bg-navy-deep { background: linear-gradient(135deg, var(--color-navy-deep), var(--color-navy)); color: #fff; }
+.brand-bg-accent { background: var(--color-accent); color: var(--color-on-accent); }
+.brand-text-navy { color: var(--color-navy); }
+.brand-text-accent { color: var(--color-accent); }
+.brand-border-accent { border-color: var(--color-accent); }
+.brand-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.75rem 1.5rem; border-radius: 0.75rem; font-weight: 700; text-decoration: none;
+  background: var(--color-accent); color: var(--color-on-accent); transition: background .2s ease, transform .2s ease;
+}
+.brand-btn:hover { background: var(--color-accent-hover); transform: translateY(-1px); }
+.brand-btn--outline { background: transparent; color: var(--color-accent-dark); border: 2px solid var(--color-accent); }
+.brand-btn--outline:hover { background: var(--color-accent); color: var(--color-on-accent); }
+
+body {
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  color: var(--color-body);
+  background-color: var(--color-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-120%); }
+  100% { transform: translateX(220%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes partners-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - var(--partners-gap) / 2)); }
+}
+
+
+/* ── WhatsApp button — one look everywhere ──
+   Use .btn-wa on new buttons. Existing hero/CTA WhatsApp links (.btn-whatsapp, and wa.me links inside
+   hero-buttons) are mapped here too, so page-specific variants no longer drift apart. */
+.btn-wa,
+.vp.vp a.btn-whatsapp,
+.svc-root.svc-root a.btn-whatsapp,
+.vp.vp [class*="hero-buttons"] a[href*="wa.me"],
+.svc-root.svc-root [class*="hero-buttons"] a[href*="wa.me"] {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 16px 32px; border-radius: 999px; border: 0;
+  background: linear-gradient(135deg, var(--color-wa-from), var(--color-wa-to));
+  color: #fff; font-size: 1.05rem; font-weight: 700; line-height: 1.2; text-decoration: none;
+  box-shadow: 0 6px 20px rgba(18, 140, 126, 0.35);
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+}
+.btn-wa:hover,
+.vp.vp a.btn-whatsapp:hover,
+.svc-root.svc-root a.btn-whatsapp:hover,
+.vp.vp [class*="hero-buttons"] a[href*="wa.me"]:hover,
+.svc-root.svc-root [class*="hero-buttons"] a[href*="wa.me"]:hover {
+  background: linear-gradient(135deg, var(--color-wa-from), var(--color-wa-to));
+  color: #fff; transform: translateY(-3px); box-shadow: 0 10px 28px rgba(18, 140, 126, 0.45); filter: brightness(1.05);
+}
+.btn-wa svg,
+.vp.vp a.btn-whatsapp svg,
+.svc-root.svc-root a.btn-whatsapp svg,
+.vp.vp [class*="hero-buttons"] a[href*="wa.me"] svg,
+.svc-root.svc-root [class*="hero-buttons"] a[href*="wa.me"] svg { width: 22px; height: 22px; flex: none; }
+@media (max-width: 640px) {
+  .btn-wa, .vp.vp a.btn-whatsapp, .svc-root.svc-root a.btn-whatsapp,
+  .vp.vp [class*="hero-buttons"] a[href*="wa.me"], .svc-root.svc-root [class*="hero-buttons"] a[href*="wa.me"] { padding: 14px 24px; font-size: 1rem; }
+}
