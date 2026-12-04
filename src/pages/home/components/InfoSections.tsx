@@ -21,7 +21,6 @@ export function IntroSection({ intro }: { intro: Home['intro'] }) {
     <section className="bg-white py-16 md:py-20">
       <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-4 md:grid-cols-2 md:gap-14">
         <Reveal>
-          <p className="mb-3 text-sm font-bold uppercase tracking-[0.14em] text-brand-red-dark">{intro.eyebrow}</p>
           <h2 className="mb-5 font-heading text-[1.9rem] font-bold leading-tight tracking-tight text-navy md:text-[2.4rem]">{intro.title}</h2>
           {intro.paragraphs.map((p) => <p key={p} className="text-lg leading-relaxed text-body">{p}</p>)}
         </Reveal>
