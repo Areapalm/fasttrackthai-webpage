@@ -17,7 +17,7 @@ export interface SiteContent {
     servicesTitle: string
     tiles: { icon: IconName; image: string; title: string; text: string; href: string; size: 'small' | 'wide' | 'tall' | 'large' }[]
     about: { title: string; paragraphs: string[]; mapTitle: string; mapCta: string }
-    intro: { eyebrow: string; title: string; paragraphs: string[]; imageAlt: string }
+    intro: { title: string; paragraphs: string[]; imageAlt: string }
     notice: { eyebrow: string; title: string; paragraphs: string[]; imageAlt: string }
     quote: { eyebrow: string; title: string; steps: string[]; cta: string; imageAlt: string }
     faqTitle: string

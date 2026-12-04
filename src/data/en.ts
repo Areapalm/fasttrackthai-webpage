@@ -29,7 +29,7 @@ export const en: SiteContent = {
     },
     advantagesTitle: 'Why Choose Fast Track Service',
     advantages: [
-      { icon: 'crown', title: 'Professional Service', text: 'VIP airport fast track and personal assistance throughout the airport.' },
+      { icon: 'crown', title: 'Professional Service', text: 'We understand your needs and provide the right support at every step.' },
       { icon: 'headset', title: 'Personal Assistance, 7 Days a Week', text: 'Your dedicated assistant is here to help whenever you need us.' },
       { icon: 'star', title: '5-Star Google Reviews and Facebook page', text: 'Recognized by our clients for attentive service and consistent quality.' },
       { icon: 'shieldCheck', title: 'Trusted Since 2021', text: 'Providing reliable support and memorable experiences.' },
@@ -54,8 +54,7 @@ export const en: SiteContent = {
       mapCta: 'Open in Google Maps',
     },
     intro: {
-      eyebrow: 'Fast Track Service & Green Corridor',
-      title: 'Entry to Thailand with confidence, stress-free and safe',
+      title: 'Enter Thailand with confidence. Enjoy a stress-free, safe arrival—and save time.',
       paragraphs: [
         'Our Fast Track Service or Green Corridor is designed especially for travelers who may feel worried or unsure about the immigration process — for any reason. We’re here to make everything smooth and comfortable for you from start to finish. 🛬🛬🛬 😊😊',
       ],
